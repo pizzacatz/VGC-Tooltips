@@ -53,20 +53,20 @@ function titleCase(value) {
     return value.charAt(0).toUpperCase() + value.slice(1).toLowerCase();
 }
 
-// The consolidated Pokemon Champions Regulation M-B export, from the champions-logic
-// project (`dist/champions-logic-mb.json`). This is the AUTHORITATIVE source for anything
+// The consolidated Pokemon Champions export (currently Regulation M-D), from the champions-logic
+// project (`dist/champions-logic.json`). This is the AUTHORITATIVE source for anything
 // legal in Champions, and it wins over the Showdown .ts files wherever the two disagree.
 //
 // They disagree more than you would guess, and never loudly. Champions rebalances moves
 // (Iron Head flinches 20% of the time, not 30%; Moonblast drops Sp. Atk 10%, not 30%; Salt
 // Cure ticks 1/16, not 1/8), retypes a couple (Growth is Grass, Snap Trap is Steel), and
-// uses an entirely different PP scheme — 404 of the 500 legal moves have a PP the Showdown
+// uses an entirely different PP scheme — most legal moves have a PP the Showdown
 // data gets wrong. None of that fails; it just renders a plausible wrong number.
 //
 // Showdown remains the source for everything Champions does not cover, which is most of the
 // dex: the extension also runs on Scarlet/Violet content, where a move Champions never heard
 // of still needs a tooltip.
-const CHAMPIONS_EXPORT = 'champions-logic-mb.json';
+const CHAMPIONS_EXPORT = 'champions-logic.json';
 
 let championsCache = null;
 function loadChampions() {
@@ -90,6 +90,7 @@ function loadChampions() {
         moves: byName(data.moves),
         abilities: byName(data.abilities),
         items: byName(data.items),
+        megas: data.mega_evolutions || [],
         alignments: data.stat_alignments || []
     };
 
@@ -133,12 +134,12 @@ const CLASSIFICATIONS = {
 // overlap is a coincidence of naming. Do not describe one in terms of the other.
 //
 // The flag -> label map above is only needed for moves Champions does NOT cover, where the
-// labels have to be derived from Showdown's flags. For the 500 legal moves the export states
+// labels have to be derived from Showdown's flags. For the legal moves the export states
 // `classifications` outright, already resolved to official labels, and that is used verbatim.
 
 // `contact` is the one flag worth keeping that Champions does not label. It is the most
 // mechanically consequential property in the game — Rough Skin, Static, Flame Body, Rocky
-// Helmet, Iron Barbs all read it — and it is on 166 moves, so dropping it would hide a real
+// Helmet, Iron Barbs all read it — and it is on 172 legal moves, so dropping it would hide a real
 // rule. It ships as its own field rather than inside `classifications`, because it is not
 // one, and renders as a final pill after them.
 
@@ -164,6 +165,17 @@ const BUILDERS = {
                 types: pokemon.types,
                 stats: `${s.hp}/${s.atk}/${s.def}/${s.spa}/${s.spd}/${s.spe}`
             };
+        }
+
+        // Cosmetic forms (Gastrodon-East, Vivillon-Fancy) have no entry of their own because
+        // nothing but their look differs. Their images still need a name to resolve to.
+        for (const pokemon of Object.values(pokedexData)) {
+            // Likewise the default form's full name: Showdown writes "Basculegion-M" in battle
+            // for what the dex calls plain "Basculegion".
+            const defaultForm = pokemon.baseForme ? [`${pokemon.name}-${pokemon.baseForme}`] : [];
+            for (const form of [...defaultForm, ...(pokemon.cosmeticFormes || [])]) {
+                if (outputJSON[pokemon.name] && !outputJSON[form]) outputJSON[form] = outputJSON[pokemon.name];
+            }
         }
 
         addLimitlessAliases(outputJSON);
@@ -198,7 +210,7 @@ const BUILDERS = {
                     .map(([, label]) => label);
 
             // Every displayed field prefers Champions, because every one of them diverges
-            // somewhere: PP on 404 of 500 moves, power on 12, accuracy on 4, type on 2
+            // somewhere: PP on 424 of 522 moves, power on 15, accuracy on 9, type on 2
             // (Growth is Grass, Snap Trap is Steel), and the description on 10 — several of
             // which are real balance changes rather than wording, e.g. Iron Head flinching
             // 20% rather than 30%.
@@ -235,7 +247,7 @@ const BUILDERS = {
         }
 
         // A legal move the Showdown source has never heard of would never be written at all,
-        // since this loop walks the Showdown dex. Nothing in M-B is Champions-only today, but
+        // since this loop walks the Showdown dex. Nothing in M-D is Champions-only today, but
         // a future regulation could add one, and it would vanish rather than fail.
         const missing = Object.keys(champions.moves).filter(name => !outputJSON[name]);
         if (missing.length > 0) {
@@ -286,7 +298,7 @@ const BUILDERS = {
 
     items() {
         console.log('⏳ Processing Items...');
-        buildDescriptionLibrary('items.ts', 'items.json', 'items');
+        buildDescriptionLibrary('items.ts', 'items.json', 'items', addMegas);
     },
 
     abilities() {
@@ -309,6 +321,10 @@ const BUILDERS = {
 //
 // Each alias is registered as an additional key onto the same record, never a replacement:
 // both spellings resolve to one tooltip, so Showdown and Limitless keep working at once.
+// Names used by other sites, which the generated Limitless table would drop on its next
+// regeneration. VR Pastes labels Floette-Eternal's Mega plain "Mega Floette".
+const EXTRA_ALIASES = { 'Mega Floette': 'Floette-Mega' };
+
 function addLimitlessAliases(outputJSON) {
     const filePath = findSource('limitless-aliases.json');
     if (!filePath) {
@@ -318,7 +334,7 @@ function addLimitlessAliases(outputJSON) {
     }
 
     const table = JSON.parse(fs.readFileSync(filePath, 'utf8'));
-    const entries = { ...(table.verified || {}), ...(table.derived || {}) };
+    const entries = { ...(table.verified || {}), ...(table.derived || {}), ...EXTRA_ALIASES };
     let added = 0;
     const orphans = [];
 
@@ -351,7 +367,7 @@ function addLimitlessAliases(outputJSON) {
 // Violet page needs. Champions also has entries with no Showdown counterpart at all — the
 // Mega-only abilities Eelevate (Eelektross-Mega) and Fire Mane (Pyroar-Mega) — so its rows
 // are added, not merely preferred, or hovering those on a team sheet would show nothing.
-function buildDescriptionLibrary(sourceFile, outputFile, championsKey) {
+function buildDescriptionLibrary(sourceFile, outputFile, championsKey, extend) {
     const data = loadSource(sourceFile);
     const champions = loadChampions()[championsKey];
     const outputJSON = {};
@@ -374,7 +390,68 @@ function buildDescriptionLibrary(sourceFile, outputFile, championsKey) {
     }
     console.log(`   ${overridden} description(s) replaced by Champions, ${added} added.`);
 
+    if (extend) extend(outputJSON);
     writeLibrary(outputFile, outputJSON);
+}
+
+// Attaches to each Mega Stone the Mega Evolution(s) it triggers, so hovering the stone can
+// show what it turns its holder into. The ability is stored by name only; content.js reads
+// its description from abilities.json, so the two can never disagree.
+//
+// Champions supplies every stone it covers. That matters most for the abilities: Showdown
+// carries placeholders for the newest Megas (Heatran-Mega as Flash Fire, where the game has
+// Water Compaction). Showdown fills in only the stones Champions lacks, such as Mewtwonite.
+//
+// One stone can serve several forms (Tatsugirinite, Meowsticite). Forms that come out
+// identical are folded into one entry listing the form names rather than repeated.
+function addMegas(items) {
+    const { megas, items: championsItems } = loadChampions();
+    const pokedex = loadSource('pokedex.ts');
+    const statLine = (s) => `${s.hp}/${s.atk}/${s.def}/${s.spa}/${s.spd}/${s.spe}`;
+    const dexByName = Object.fromEntries(Object.values(pokedex).map(p => [p.name, p]));
+    const stoneBySlug = Object.fromEntries(Object.values(championsItems).map(i => [i.slug, i.name]));
+
+    const attach = (stone, name, record) => {
+        const dex = dexByName[name];
+        // "Curly-Mega" -> "Curly"; a plain "Mega", "Mega-X" or "Mega-Z" has no form prefix.
+        const form = /^(.+)-Mega$/.exec((dex && dex.forme) || '');
+        const list = items[stone].megas = items[stone].megas || [];
+        const twin = form && list.find(m => m.forms && m.stats === record.stats
+            && m.ability === record.ability && m.types.join() === record.types.join());
+        if (twin) twin.forms.push(form[1]);
+        else if (form) list.push({ name: `${dex.baseSpecies}-Mega`, forms: [form[1]], ...record });
+        else list.push({ name, ...record });
+    };
+
+    const unlinked = [];
+    for (const mega of megas) {
+        const stone = stoneBySlug[mega.mega_stone];
+        if (!stone || !items[stone]) { unlinked.push(`${mega.name} (${mega.mega_stone})`); continue; }
+        attach(stone, mega.name, {
+            types: mega.types.map(titleCase),
+            stats: statLine(mega.base_stats),
+            ability: mega.ability.name
+        });
+    }
+    // A stone with no Mega would quietly fall back to the plain item tooltip.
+    for (const item of Object.values(championsItems)) {
+        if ((item.categories || []).includes('Mega Stone') && !items[item.name].megas) unlinked.push(item.name);
+    }
+    if (unlinked.length > 0) throw new Error(`Mega Stones and Megas that do not link up: ${unlinked.join(', ')}`);
+
+    let fallback = 0;
+    for (const mon of Object.values(pokedex)) {
+        const stone = mon.requiredItem;
+        if (!/(^|-)Mega(-|$)/.test(mon.forme || '') || !items[stone] || championsItems[stone]) continue;
+        const record = { types: mon.types, stats: statLine(mon.baseStats) };
+        // Showdown copies the base species' ability onto a Mega whose real one is not known
+        // yet. Leave the ability off rather than present the placeholder as fact.
+        const base = dexByName[mon.baseSpecies];
+        if (mon.abilities[0] !== base.abilities[0]) record.ability = mon.abilities[0];
+        attach(stone, mon.name, record);
+        fallback++;
+    }
+    console.log(`   ${megas.length} Mega Evolution(s) linked from Champions, ${fallback} from Showdown.`);
 }
 
 // A name that exists in two libraries (currently only "Metronome": move + item) has

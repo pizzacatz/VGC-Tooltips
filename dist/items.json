@@ -3,10 +3,31 @@
         "description": "Holder's Ability cannot be changed, suppressed, or ignored by any effect."
     },
     "Abomasite": {
-        "description": "If held by an Abomasnow, this item allows it to Mega Evolve in battle."
+        "description": "If held by an Abomasnow, this item allows it to Mega Evolve in battle.",
+        "megas": [
+            {
+                "name": "Abomasnow-Mega",
+                "types": [
+                    "Grass",
+                    "Ice"
+                ],
+                "stats": "90/132/105/132/105/30",
+                "ability": "Snow Warning"
+            }
+        ]
     },
     "Absolite": {
-        "description": "If held by an Absol, this item allows it to Mega Evolve into Mega Absol in battle."
+        "description": "If held by an Absol, this item allows it to Mega Evolve into Mega Absol in battle.",
+        "megas": [
+            {
+                "name": "Absol-Mega",
+                "types": [
+                    "Dark"
+                ],
+                "stats": "65/150/60/115/60/115",
+                "ability": "Magic Bounce"
+            }
+        ]
     },
     "Absorb Bulb": {
         "description": "Raises holder's Sp. Atk by 1 stage if hit by a Water-type attack. Single use."
@@ -21,10 +42,31 @@
         "description": "Raises holder's Speed by 1 stage if it gets affected by Intimidate. Single use."
     },
     "Aerodactylite": {
-        "description": "If held by an Aerodactyl, this item allows it to Mega Evolve in battle."
+        "description": "If held by an Aerodactyl, this item allows it to Mega Evolve in battle.",
+        "megas": [
+            {
+                "name": "Aerodactyl-Mega",
+                "types": [
+                    "Rock",
+                    "Flying"
+                ],
+                "stats": "80/135/85/70/95/150",
+                "ability": "Tough Claws"
+            }
+        ]
     },
     "Aggronite": {
-        "description": "If held by an Aggron, this item allows it to Mega Evolve in battle."
+        "description": "If held by an Aggron, this item allows it to Mega Evolve in battle.",
+        "megas": [
+            {
+                "name": "Aggron-Mega",
+                "types": [
+                    "Steel"
+                ],
+                "stats": "70/140/230/60/80/50",
+                "ability": "Filter"
+            }
+        ]
     },
     "Aguav Berry": {
         "description": "Restores 1/3 max HP at 1/4 max HP or less; confuses if -SpD Nature. Single use."
@@ -33,16 +75,48 @@
         "description": "Holder is immune to Ground-type attacks. Pops when holder is hit."
     },
     "Alakazite": {
-        "description": "If held by an Alakazam, this item allows it to Mega Evolve in battle."
+        "description": "If held by an Alakazam, this item allows it to Mega Evolve in battle.",
+        "megas": [
+            {
+                "name": "Alakazam-Mega",
+                "types": [
+                    "Psychic"
+                ],
+                "stats": "55/50/65/175/105/150",
+                "ability": "Trace"
+            }
+        ]
     },
     "Aloraichium Z": {
         "description": "If held by an Alolan Raichu with Thunderbolt, it can use Stoked Sparksurfer."
     },
     "Altarianite": {
-        "description": "If held by an Altaria, this item allows it to Mega Evolve in battle."
+        "description": "If held by an Altaria, this item allows it to Mega Evolve in battle.",
+        "megas": [
+            {
+                "name": "Altaria-Mega",
+                "types": [
+                    "Dragon",
+                    "Fairy"
+                ],
+                "stats": "75/110/110/110/105/80",
+                "ability": "Pixilate"
+            }
+        ]
     },
     "Ampharosite": {
-        "description": "If held by an Ampharos, this item allows it to Mega Evolve in battle."
+        "description": "If held by an Ampharos, this item allows it to Mega Evolve in battle.",
+        "megas": [
+            {
+                "name": "Ampharos-Mega",
+                "types": [
+                    "Electric",
+                    "Dragon"
+                ],
+                "stats": "90/95/105/165/110/45",
+                "ability": "Mold Breaker"
+            }
+        ]
     },
     "Apicot Berry": {
         "description": "Raises holder's Sp. Def by 1 stage when at 1/4 max HP or less. Single use."
@@ -54,10 +128,21 @@
         "description": "Holder is cured if it is frozen. Single use."
     },
     "Assault Vest": {
-        "description": "Holder's Sp. Def is 1.5x, but it can only select damaging moves."
+        "description": "Holder's Sp. Def is 1.5×, but it can only select damaging moves."
     },
     "Audinite": {
-        "description": "If held by an Audino, this item allows it to Mega Evolve in battle."
+        "description": "If held by an Audino, this item allows it to Mega Evolve in battle.",
+        "megas": [
+            {
+                "name": "Audino-Mega",
+                "types": [
+                    "Normal",
+                    "Fairy"
+                ],
+                "stats": "103/60/126/80/126/50",
+                "ability": "Healer"
+            }
+        ]
     },
     "Auspicious Armor": {
         "description": "Evolves Charcadet into Armarouge when used."
@@ -66,16 +151,48 @@
         "description": "Halves damage taken from a supereffective Steel-type attack. Single use."
     },
     "Banettite": {
-        "description": "If held by a Banette, this item allows it to Mega Evolve in battle."
+        "description": "If held by a Banette, this item allows it to Mega Evolve in battle.",
+        "megas": [
+            {
+                "name": "Banette-Mega",
+                "types": [
+                    "Ghost"
+                ],
+                "stats": "64/165/75/93/83/75",
+                "ability": "Prankster"
+            }
+        ]
     },
     "Barbaracite": {
-        "description": "If held by a Barbaracle, this item allows it to Mega Evolve in battle."
+        "description": "If held by a Barbaracle, this item allows it to Mega Evolve in battle.",
+        "megas": [
+            {
+                "name": "Barbaracle-Mega",
+                "types": [
+                    "Rock",
+                    "Fighting"
+                ],
+                "stats": "72/140/130/64/106/88",
+                "ability": "Tough Claws"
+            }
+        ]
     },
     "Beast Ball": {
         "description": "A special Poke Ball designed to catch Ultra Beasts."
     },
     "Beedrillite": {
-        "description": "If held by a Beedrill, this item allows it to Mega Evolve in battle."
+        "description": "If held by a Beedrill, this item allows it to Mega Evolve in battle.",
+        "megas": [
+            {
+                "name": "Beedrill-Mega",
+                "types": [
+                    "Bug",
+                    "Poison"
+                ],
+                "stats": "65/150/40/15/80/145",
+                "ability": "Adaptability"
+            }
+        ]
     },
     "Belue Berry": {
         "description": "Cannot be eaten by the holder. No effect when eaten with Bug Bite or Pluck."
@@ -90,25 +207,46 @@
         "description": "A big nugget of pure gold that gives off a lustrous gleam."
     },
     "Big Root": {
-        "description": "Holder gains 1.3x HP from draining/Aqua Ring/Ingrain/Leech Seed/Strength Sap."
+        "description": "Holder gains 1.3× HP from draining/Aqua Ring/Ingrain/Leech Seed/Strength Sap."
     },
     "Binding Band": {
         "description": "Holder's partial-trapping moves deal 1/6 max HP per turn instead of 1/8."
     },
     "Black Belt": {
-        "description": "Holder's Fighting-type attacks have 1.2x power."
+        "description": "Holder's Fighting-type attacks have 1.2× power."
     },
     "Black Sludge": {
         "description": "Each turn, if holder is a Poison type, restores 1/16 max HP; loses 1/8 if not."
     },
     "Black Glasses": {
-        "description": "Holder's Dark-type attacks have 1.2x power."
+        "description": "Holder's Dark-type attacks have 1.2× power."
     },
     "Blastoisinite": {
-        "description": "If held by a Blastoise, this item allows it to Mega Evolve in battle."
+        "description": "If held by a Blastoise, this item allows it to Mega Evolve in battle.",
+        "megas": [
+            {
+                "name": "Blastoise-Mega",
+                "types": [
+                    "Water"
+                ],
+                "stats": "79/103/120/135/115/78",
+                "ability": "Mega Launcher"
+            }
+        ]
     },
     "Blazikenite": {
-        "description": "If held by a Blaziken, this item allows it to Mega Evolve in battle."
+        "description": "If held by a Blaziken, this item allows it to Mega Evolve in battle.",
+        "megas": [
+            {
+                "name": "Blaziken-Mega",
+                "types": [
+                    "Fire",
+                    "Fighting"
+                ],
+                "stats": "80/160/80/130/80/100",
+                "ability": "Speed Boost"
+            }
+        ]
     },
     "Blue Orb": {
         "description": "If held by a Kyogre, this item triggers its Primal Reversion in battle."
@@ -126,7 +264,7 @@
         "description": "Used for Hyper Training. One of a Pokemon's stats is calculated with an IV of 31."
     },
     "Bright Powder": {
-        "description": "The accuracy of attacks against the holder is 0.9x."
+        "description": "The accuracy of attacks against the holder is 0.9×."
     },
     "Bug Gem": {
         "description": "Holder's first successful Bug-type attack will have 1.3x power. Single use."
@@ -141,22 +279,66 @@
         "description": "Holder's Techno Blast is Fire type."
     },
     "Cameruptite": {
-        "description": "If held by a Camerupt, this item allows it to Mega Evolve in battle."
+        "description": "If held by a Camerupt, this item allows it to Mega Evolve in battle.",
+        "megas": [
+            {
+                "name": "Camerupt-Mega",
+                "types": [
+                    "Fire",
+                    "Ground"
+                ],
+                "stats": "70/120/100/145/105/20",
+                "ability": "Sheer Force"
+            }
+        ]
     },
     "Cell Battery": {
         "description": "Raises holder's Attack by 1 if hit by an Electric-type attack. Single use."
     },
     "Chandelurite": {
-        "description": "If held by a Chandelure, this item allows it to Mega Evolve in battle."
+        "description": "If held by a Chandelure, this item allows it to Mega Evolve in battle.",
+        "megas": [
+            {
+                "name": "Chandelure-Mega",
+                "types": [
+                    "Ghost",
+                    "Fire"
+                ],
+                "stats": "60/75/110/175/110/90",
+                "ability": "Infiltrator"
+            }
+        ]
     },
     "Charcoal": {
-        "description": "Holder's Fire-type attacks have 1.2x power."
+        "description": "Holder's Fire-type attacks have 1.2× power."
     },
     "Charizardite X": {
-        "description": "If held by a Charizard, this item allows it to Mega Evolve into Mega Charizard X."
+        "description": "If held by a Charizard, this item allows it to Mega Evolve into Mega Charizard X.",
+        "megas": [
+            {
+                "name": "Charizard-Mega-X",
+                "types": [
+                    "Fire",
+                    "Dragon"
+                ],
+                "stats": "78/130/111/130/85/100",
+                "ability": "Tough Claws"
+            }
+        ]
     },
     "Charizardite Y": {
-        "description": "If held by a Charizard, this item allows it to Mega Evolve into Mega Charizard Y."
+        "description": "If held by a Charizard, this item allows it to Mega Evolve into Mega Charizard Y.",
+        "megas": [
+            {
+                "name": "Charizard-Mega-Y",
+                "types": [
+                    "Fire",
+                    "Flying"
+                ],
+                "stats": "78/104/78/159/115/100",
+                "ability": "Drought"
+            }
+        ]
     },
     "Charti Berry": {
         "description": "Halves damage taken from a supereffective Rock-type attack. Single use."
@@ -168,7 +350,18 @@
         "description": "A rare Poke Ball that has been crafted to commemorate an occasion."
     },
     "Chesnaughtite": {
-        "description": "If held by a Chesnaught, this item allows it to Mega Evolve in battle."
+        "description": "If held by a Chesnaught, this item allows it to Mega Evolve in battle.",
+        "megas": [
+            {
+                "name": "Chesnaught-Mega",
+                "types": [
+                    "Grass",
+                    "Fighting"
+                ],
+                "stats": "88/137/172/74/115/44",
+                "ability": "Bulletproof"
+            }
+        ]
     },
     "Chesto Berry": {
         "description": "Holder wakes up if it is asleep. Single use."
@@ -183,13 +376,13 @@
         "description": "Evolves Sinistea-Antique into Polteageist-Antique when used."
     },
     "Choice Band": {
-        "description": "Holder's Attack is 1.5x, but it can only select the first move it executes."
+        "description": "Holder's Attack is 1.5×, but it can only select the first move it executes."
     },
     "Choice Scarf": {
-        "description": "Holder's Speed is 1.5x, but it can only select the first move it executes."
+        "description": "Holder's Speed is 1.5×, but it can only select the first move it executes."
     },
     "Choice Specs": {
-        "description": "Holder's Sp. Atk is 1.5x, but it can only select the first move it executes."
+        "description": "Holder's Sp. Atk is 1.5×, but it can only select the first move it executes."
     },
     "Chople Berry": {
         "description": "Halves damage taken from a supereffective Fighting-type attack. Single use."
@@ -201,7 +394,18 @@
         "description": "Prevents other Pokemon from lowering the holder's stat stages."
     },
     "Clefablite": {
-        "description": "If held by a Clefable, this item allows it to Mega Evolve in battle."
+        "description": "If held by a Clefable, this item allows it to Mega Evolve in battle.",
+        "megas": [
+            {
+                "name": "Clefable-Mega",
+                "types": [
+                    "Fairy",
+                    "Flying"
+                ],
+                "stats": "95/80/93/135/110/70",
+                "ability": "Magic Bounce"
+            }
+        ]
     },
     "Clover Sweet": {
         "description": "Evolves Milcery into Alcremie when held and spun around."
@@ -255,13 +459,35 @@
         "description": "If held by a Clamperl, its Sp. Atk is doubled."
     },
     "Delphoxite": {
-        "description": "If held by a Delphox, this item allows it to Mega Evolve in battle."
+        "description": "If held by a Delphox, this item allows it to Mega Evolve in battle.",
+        "megas": [
+            {
+                "name": "Delphox-Mega",
+                "types": [
+                    "Fire",
+                    "Psychic"
+                ],
+                "stats": "75/69/72/159/125/134",
+                "ability": "Levitate"
+            }
+        ]
     },
     "Destiny Knot": {
         "description": "If holder becomes infatuated, the other Pokemon also becomes infatuated."
     },
     "Diancite": {
-        "description": "If held by a Diancie, this item allows it to Mega Evolve in battle."
+        "description": "If held by a Diancie, this item allows it to Mega Evolve in battle.",
+        "megas": [
+            {
+                "name": "Diancie-Mega",
+                "types": [
+                    "Rock",
+                    "Fairy"
+                ],
+                "stats": "50/160/110/160/110/110",
+                "ability": "Magic Bounce"
+            }
+        ]
     },
     "Dive Ball": {
         "description": "A Poke Ball that works especially well on Pokemon that live underwater."
@@ -276,16 +502,38 @@
         "description": "Holder's Dragon-type attacks have 1.2x power. Judgment is Dragon type."
     },
     "Dragalgite": {
-        "description": "If held by a Dragalge, this item allows it to Mega Evolve in battle."
+        "description": "If held by a Dragalge, this item allows it to Mega Evolve in battle.",
+        "megas": [
+            {
+                "name": "Dragalge-Mega",
+                "types": [
+                    "Poison",
+                    "Dragon"
+                ],
+                "stats": "65/85/105/132/163/44",
+                "ability": "Regenerator"
+            }
+        ]
     },
     "Dragon Fang": {
-        "description": "Holder's Dragon-type attacks have 1.2x power."
+        "description": "Holder's Dragon-type attacks have 1.2× power."
     },
     "Dragon Gem": {
         "description": "Holder's first successful Dragon-type attack will have 1.3x power. Single use."
     },
     "Dragoninite": {
-        "description": "If held by a Dragonite, this item allows it to Mega Evolve in battle."
+        "description": "If held by a Dragonite, this item allows it to Mega Evolve in battle.",
+        "megas": [
+            {
+                "name": "Dragonite-Mega",
+                "types": [
+                    "Dragon",
+                    "Flying"
+                ],
+                "stats": "91/124/115/145/125/100",
+                "ability": "Multiscale"
+            }
+        ]
     },
     "Dragonium Z": {
         "description": "If holder has a Dragon move, this item allows it to use a Dragon Z-Move."
@@ -297,7 +545,18 @@
         "description": "Evolves Seadra into Kingdra when traded."
     },
     "Drampanite": {
-        "description": "If held by a Drampa, this item allows it to Mega Evolve in battle."
+        "description": "If held by a Drampa, this item allows it to Mega Evolve in battle.",
+        "megas": [
+            {
+                "name": "Drampa-Mega",
+                "types": [
+                    "Normal",
+                    "Dragon"
+                ],
+                "stats": "78/85/110/160/116/36",
+                "ability": "Berserk"
+            }
+        ]
     },
     "Dread Plate": {
         "description": "Holder's Dark-type attacks have 1.2x power. Judgment is Dark type."
@@ -321,7 +580,17 @@
         "description": "Holder's Ground-type attacks have 1.2x power. Judgment is Ground type."
     },
     "Eelektrossite": {
-        "description": "If held by an Eelektross, this item allows it to Mega Evolve in battle."
+        "description": "If held by an Eelektross, this item allows it to Mega Evolve in battle.",
+        "megas": [
+            {
+                "name": "Eelektross-Mega",
+                "types": [
+                    "Electric"
+                ],
+                "stats": "85/145/80/135/90/80",
+                "ability": "Eelevate"
+            }
+        ]
     },
     "Eevium Z": {
         "description": "If held by an Eevee with Last Resort, it can use Extreme Evoboost."
@@ -348,7 +617,18 @@
         "description": "If holder has an Electric move, this item allows it to use an Electric Z-Move."
     },
     "Emboarite": {
-        "description": "If held by an Emboar, this item allows it to Mega Evolve in battle."
+        "description": "If held by an Emboar, this item allows it to Mega Evolve in battle.",
+        "megas": [
+            {
+                "name": "Emboar-Mega",
+                "types": [
+                    "Fire",
+                    "Fighting"
+                ],
+                "stats": "110/148/75/110/110/75",
+                "ability": "Mold Breaker"
+            }
+        ]
     },
     "Enigma Berry": {
         "description": "Restores 1/4 max HP after holder is hit by a supereffective move. Single use."
@@ -357,16 +637,27 @@
         "description": "If holder's species can evolve, its Defense and Sp. Def are 1.5x."
     },
     "Excadrite": {
-        "description": "If held by an Excadrill, this item allows it to Mega Evolve in battle."
+        "description": "If held by an Excadrill, this item allows it to Mega Evolve in battle.",
+        "megas": [
+            {
+                "name": "Excadrill-Mega",
+                "types": [
+                    "Ground",
+                    "Steel"
+                ],
+                "stats": "110/165/100/65/65/103",
+                "ability": "Piercing Drill"
+            }
+        ]
     },
     "Expert Belt": {
-        "description": "Holder's attacks that are super effective against the target do 1.2x damage."
+        "description": "Holder's attacks that are super effective against the target do 1.2× damage."
     },
     "Fairium Z": {
         "description": "If holder has a Fairy move, this item allows it to use a Fairy Z-Move."
     },
     "Fairy Feather": {
-        "description": "Holder's Fairy-type attacks have 1.2x power."
+        "description": "Holder's Fairy-type attacks have 1.2× power."
     },
     "Fairy Gem": {
         "description": "Holder's first successful Fairy-type attack will have 1.3x power. Single use."
@@ -375,13 +666,34 @@
         "description": "Holder's Multi-Attack is Fairy type."
     },
     "Falinksite": {
-        "description": "If held by a Falinks, this item allows it to Mega Evolve in battle."
+        "description": "If held by a Falinks, this item allows it to Mega Evolve in battle.",
+        "megas": [
+            {
+                "name": "Falinks-Mega",
+                "types": [
+                    "Fighting"
+                ],
+                "stats": "65/135/135/70/65/100",
+                "ability": "Defiant"
+            }
+        ]
     },
     "Fast Ball": {
         "description": "A Poke Ball that makes it easier to catch Pokemon which are quick to run away."
     },
     "Feraligite": {
-        "description": "If held by a Feraligatr, this item allows it to Mega Evolve in battle."
+        "description": "If held by a Feraligatr, this item allows it to Mega Evolve in battle.",
+        "megas": [
+            {
+                "name": "Feraligatr-Mega",
+                "types": [
+                    "Water",
+                    "Dragon"
+                ],
+                "stats": "85/160/125/89/93/78",
+                "ability": "Dragonize"
+            }
+        ]
     },
     "Fighting Gem": {
         "description": "Holder's first successful Fighting-type attack will have 1.3x power. Single use."
@@ -420,7 +732,17 @@
         "description": "Holder's weight is halved."
     },
     "Floettite": {
-        "description": "If held by an Eternal Flower Floette, this item allows it to Mega Evolve in battle."
+        "description": "If held by an Eternal Flower Floette, this item allows it to Mega Evolve in battle.",
+        "megas": [
+            {
+                "name": "Floette-Mega",
+                "types": [
+                    "Fairy"
+                ],
+                "stats": "74/85/87/155/148/102",
+                "ability": "Fairy Aura"
+            }
+        ]
     },
     "Flower Sweet": {
         "description": "Evolves Milcery into Alcremie when held and spun around."
@@ -456,7 +778,18 @@
         "description": "A Poke Ball that makes caught Pokemon more friendly."
     },
     "Froslassite": {
-        "description": "If held by a Froslass, this item allows it to Mega Evolve in battle."
+        "description": "If held by a Froslass, this item allows it to Mega Evolve in battle.",
+        "megas": [
+            {
+                "name": "Froslass-Mega",
+                "types": [
+                    "Ice",
+                    "Ghost"
+                ],
+                "stats": "70/80/70/140/100/120",
+                "ability": "Snow Warning"
+            }
+        ]
     },
     "Full Incense": {
         "description": "Holder moves last in its priority bracket."
@@ -468,19 +801,63 @@
         "description": "Evolves Galarian Slowpoke into Galarian Slowking when used."
     },
     "Galladite": {
-        "description": "If held by a Gallade, this item allows it to Mega Evolve in battle."
+        "description": "If held by a Gallade, this item allows it to Mega Evolve in battle.",
+        "megas": [
+            {
+                "name": "Gallade-Mega",
+                "types": [
+                    "Psychic",
+                    "Fighting"
+                ],
+                "stats": "68/165/95/65/115/110",
+                "ability": "Inner Focus"
+            }
+        ]
     },
     "Ganlon Berry": {
         "description": "Raises holder's Defense by 1 stage when at 1/4 max HP or less. Single use."
     },
     "Garchompite": {
-        "description": "If held by a Garchomp, this item allows it to Mega Evolve into Mega Garchomp."
+        "description": "If held by a Garchomp, this item allows it to Mega Evolve into Mega Garchomp.",
+        "megas": [
+            {
+                "name": "Garchomp-Mega",
+                "types": [
+                    "Dragon",
+                    "Ground"
+                ],
+                "stats": "108/170/115/120/95/92",
+                "ability": "Sand Force"
+            }
+        ]
     },
     "Gardevoirite": {
-        "description": "If held by a Gardevoir, this item allows it to Mega Evolve in battle."
+        "description": "If held by a Gardevoir, this item allows it to Mega Evolve in battle.",
+        "megas": [
+            {
+                "name": "Gardevoir-Mega",
+                "types": [
+                    "Psychic",
+                    "Fairy"
+                ],
+                "stats": "68/85/65/165/135/100",
+                "ability": "Pixilate"
+            }
+        ]
     },
     "Gengarite": {
-        "description": "If held by a Gengar, this item allows it to Mega Evolve in battle."
+        "description": "If held by a Gengar, this item allows it to Mega Evolve in battle.",
+        "megas": [
+            {
+                "name": "Gengar-Mega",
+                "types": [
+                    "Ghost",
+                    "Poison"
+                ],
+                "stats": "60/65/80/170/95/130",
+                "ability": "Shadow Tag"
+            }
+        ]
     },
     "Ghost Gem": {
         "description": "Holder's first successful Ghost-type attack will have 1.3x power. Single use."
@@ -492,7 +869,17 @@
         "description": "Holder's Multi-Attack is Ghost type."
     },
     "Glalitite": {
-        "description": "If held by a Glalie, this item allows it to Mega Evolve in battle."
+        "description": "If held by a Glalie, this item allows it to Mega Evolve in battle.",
+        "megas": [
+            {
+                "name": "Glalie-Mega",
+                "types": [
+                    "Ice"
+                ],
+                "stats": "80/120/80/120/80/100",
+                "ability": "Refrigerate"
+            }
+        ]
     },
     "Gold Bottle Cap": {
         "description": "Used for Hyper Training. All of a Pokemon's stats are calculated with an IV of 31."
@@ -513,7 +900,18 @@
         "description": "A high-performance Ball that provides a higher catch rate than a Poke Ball."
     },
     "Greninjite": {
-        "description": "If held by a Greninja, this item allows it to Mega Evolve in battle."
+        "description": "If held by a Greninja, this item allows it to Mega Evolve in battle.",
+        "megas": [
+            {
+                "name": "Greninja-Mega",
+                "types": [
+                    "Water",
+                    "Dark"
+                ],
+                "stats": "72/125/77/133/81/142",
+                "ability": "Protean"
+            }
+        ]
     },
     "Grepa Berry": {
         "description": "Cannot be eaten by the holder. No effect when eaten with Bug Bite or Pluck."
@@ -537,16 +935,38 @@
         "description": "Holder's Multi-Attack is Ground type."
     },
     "Gyaradosite": {
-        "description": "If held by a Gyarados, this item allows it to Mega Evolve in battle."
+        "description": "If held by a Gyarados, this item allows it to Mega Evolve in battle.",
+        "megas": [
+            {
+                "name": "Gyarados-Mega",
+                "types": [
+                    "Water",
+                    "Dark"
+                ],
+                "stats": "95/155/109/70/130/81",
+                "ability": "Mold Breaker"
+            }
+        ]
     },
     "Haban Berry": {
         "description": "Halves damage taken from a supereffective Dragon-type attack. Single use."
     },
     "Hard Stone": {
-        "description": "Holder's Rock-type attacks have 1.2x power."
+        "description": "Holder's Rock-type attacks have 1.2× power."
     },
     "Hawluchanite": {
-        "description": "If held by a Hawlucha, this item allows it to Mega Evolve in battle."
+        "description": "If held by a Hawlucha, this item allows it to Mega Evolve in battle.",
+        "megas": [
+            {
+                "name": "Hawlucha-Mega",
+                "types": [
+                    "Fighting",
+                    "Flying"
+                ],
+                "stats": "78/137/100/74/93/118",
+                "ability": "No Guard"
+            }
+        ]
     },
     "Heal Ball": {
         "description": "A remedial Poke Ball that restores the caught Pokemon's HP and status problem."
@@ -567,13 +987,35 @@
         "description": "Can be revived into Omanyte."
     },
     "Heracronite": {
-        "description": "If held by a Heracross, this item allows it to Mega Evolve in battle."
+        "description": "If held by a Heracross, this item allows it to Mega Evolve in battle.",
+        "megas": [
+            {
+                "name": "Heracross-Mega",
+                "types": [
+                    "Bug",
+                    "Fighting"
+                ],
+                "stats": "80/185/115/40/105/75",
+                "ability": "Skill Link"
+            }
+        ]
     },
     "Hondew Berry": {
         "description": "Cannot be eaten by the holder. No effect when eaten with Bug Bite or Pluck."
     },
     "Houndoominite": {
-        "description": "If held by a Houndoom, this item allows it to Mega Evolve in battle."
+        "description": "If held by a Houndoom, this item allows it to Mega Evolve in battle.",
+        "megas": [
+            {
+                "name": "Houndoom-Mega",
+                "types": [
+                    "Dark",
+                    "Fire"
+                ],
+                "stats": "75/90/90/140/90/115",
+                "ability": "Solar Power"
+            }
+        ]
     },
     "Iapapa Berry": {
         "description": "Restores 1/3 max HP at 1/4 max HP or less; confuses if -Def Nature. Single use."
@@ -615,7 +1057,17 @@
         "description": "Can be revived into Tyrunt."
     },
     "Kangaskhanite": {
-        "description": "If held by a Kangaskhan, this item allows it to Mega Evolve in battle."
+        "description": "If held by a Kangaskhan, this item allows it to Mega Evolve in battle.",
+        "megas": [
+            {
+                "name": "Kangaskhan-Mega",
+                "types": [
+                    "Normal"
+                ],
+                "stats": "105/125/100/60/100/100",
+                "ability": "Parental Bond"
+            }
+        ]
     },
     "Kasib Berry": {
         "description": "Halves damage taken from a supereffective Ghost-type attack. Single use."
@@ -642,10 +1094,32 @@
         "description": "Holder gains the Focus Energy effect when at 1/4 max HP or less. Single use."
     },
     "Latiasite": {
-        "description": "If held by a Latias, this item allows it to Mega Evolve in battle."
+        "description": "If held by a Latias, this item allows it to Mega Evolve in battle.",
+        "megas": [
+            {
+                "name": "Latias-Mega",
+                "types": [
+                    "Dragon",
+                    "Psychic"
+                ],
+                "stats": "80/100/120/140/150/110",
+                "ability": "Levitate"
+            }
+        ]
     },
     "Latiosite": {
-        "description": "If held by a Latios, this item allows it to Mega Evolve in battle."
+        "description": "If held by a Latios, this item allows it to Mega Evolve in battle.",
+        "megas": [
+            {
+                "name": "Latios-Mega",
+                "types": [
+                    "Dragon",
+                    "Psychic"
+                ],
+                "stats": "80/130/100/160/120/110",
+                "ability": "Levitate"
+            }
+        ]
     },
     "Lax Incense": {
         "description": "The accuracy of attacks against the holder is 0.9x."
@@ -669,7 +1143,7 @@
         "description": "Raises holder's Attack by 1 stage when at 1/4 max HP or less. Single use."
     },
     "Life Orb": {
-        "description": "Holder's attacks do 1.3x damage, and it loses 1/10 its max HP after the attack."
+        "description": "Holder's attacks do 1.3× damage, and it loses 1/10 its max HP after the attack."
     },
     "Light Ball": {
         "description": "If held by a Pikachu, its Attack and Sp. Atk are doubled."
@@ -681,7 +1155,18 @@
         "description": "Holder's moves that hit 2-5 times hit 4-5 times; Population Bomb hits 4-10 times."
     },
     "Lopunnite": {
-        "description": "If held by a Lopunny, this item allows it to Mega Evolve in battle."
+        "description": "If held by a Lopunny, this item allows it to Mega Evolve in battle.",
+        "megas": [
+            {
+                "name": "Lopunny-Mega",
+                "types": [
+                    "Normal",
+                    "Fighting"
+                ],
+                "stats": "65/136/94/54/96/135",
+                "ability": "Scrappy"
+            }
+        ]
     },
     "Love Ball": {
         "description": "Poke Ball for catching Pokemon that are the opposite gender of your Pokemon."
@@ -690,7 +1175,18 @@
         "description": "Evolves Milcery into Alcremie when held and spun around."
     },
     "Lucarionite": {
-        "description": "If held by a Lucario, this item allows it to Mega Evolve into Mega Lucario in battle."
+        "description": "If held by a Lucario, this item allows it to Mega Evolve into Mega Lucario in battle.",
+        "megas": [
+            {
+                "name": "Lucario-Mega",
+                "types": [
+                    "Fighting",
+                    "Steel"
+                ],
+                "stats": "70/145/88/140/70/112",
+                "ability": "Adaptability"
+            }
+        ]
     },
     "Lucky Punch": {
         "description": "If held by a Chansey, its critical hit ratio is raised by 2 stages."
@@ -726,7 +1222,7 @@
         "description": "Evolves Magmar into Magmortar when traded."
     },
     "Magnet": {
-        "description": "Holder's Electric-type attacks have 1.2x power."
+        "description": "Holder's Electric-type attacks have 1.2× power."
     },
     "Mago Berry": {
         "description": "Restores 1/3 max HP at 1/4 max HP or less; confuses if -Spe Nature. Single use."
@@ -738,13 +1234,34 @@
         "description": "Cannot be given to or taken from a Pokemon, except by Covet/Knock Off/Thief."
     },
     "Malamarite": {
-        "description": "If held by a Malamar, this item allows it to Mega Evolve in battle."
+        "description": "If held by a Malamar, this item allows it to Mega Evolve in battle.",
+        "megas": [
+            {
+                "name": "Malamar-Mega",
+                "types": [
+                    "Dark",
+                    "Psychic"
+                ],
+                "stats": "86/102/88/98/120/88",
+                "ability": "Contrary"
+            }
+        ]
     },
     "Malicious Armor": {
         "description": "Evolves Charcadet into Ceruledge when used."
     },
     "Manectite": {
-        "description": "If held by a Manectric, this item allows it to Mega Evolve in battle."
+        "description": "If held by a Manectric, this item allows it to Mega Evolve in battle.",
+        "megas": [
+            {
+                "name": "Manectric-Mega",
+                "types": [
+                    "Electric"
+                ],
+                "stats": "70/75/80/135/80/135",
+                "ability": "Intimidate"
+            }
+        ]
     },
     "Maranga Berry": {
         "description": "Raises holder's Sp. Def by 1 stage after it is hit by a special attack. Single use."
@@ -759,43 +1276,108 @@
         "description": "Evolves Poltchageist-Artisan into Sinistcha-Masterpiece when used."
     },
     "Mawilite": {
-        "description": "If held by a Mawile, this item allows it to Mega Evolve in battle."
+        "description": "If held by a Mawile, this item allows it to Mega Evolve in battle.",
+        "megas": [
+            {
+                "name": "Mawile-Mega",
+                "types": [
+                    "Steel",
+                    "Fairy"
+                ],
+                "stats": "50/105/125/55/95/50",
+                "ability": "Huge Power"
+            }
+        ]
     },
     "Meadow Plate": {
         "description": "Holder's Grass-type attacks have 1.2x power. Judgment is Grass type."
     },
     "Medichamite": {
-        "description": "If held by a Medicham, this item allows it to Mega Evolve in battle."
+        "description": "If held by a Medicham, this item allows it to Mega Evolve in battle.",
+        "megas": [
+            {
+                "name": "Medicham-Mega",
+                "types": [
+                    "Fighting",
+                    "Psychic"
+                ],
+                "stats": "60/100/85/80/85/100",
+                "ability": "Pure Power"
+            }
+        ]
     },
     "Meganiumite": {
-        "description": "If held by a Meganium, this item allows it to Mega Evolve in battle."
+        "description": "If held by a Meganium, this item allows it to Mega Evolve in battle.",
+        "megas": [
+            {
+                "name": "Meganium-Mega",
+                "types": [
+                    "Grass",
+                    "Fairy"
+                ],
+                "stats": "80/92/115/143/115/80",
+                "ability": "Mega Sol"
+            }
+        ]
     },
     "Mental Herb": {
         "description": "Cures holder of Attract, Disable, Encore, Heal Block, Taunt, Torment. Single use."
     },
     "Metagrossite": {
-        "description": "If held by a Metagross, this item allows it to Mega Evolve in battle."
+        "description": "If held by a Metagross, this item allows it to Mega Evolve in battle.",
+        "megas": [
+            {
+                "name": "Metagross-Mega",
+                "types": [
+                    "Steel",
+                    "Psychic"
+                ],
+                "stats": "80/145/150/105/110/110",
+                "ability": "Tough Claws"
+            }
+        ]
     },
     "Metal Alloy": {
         "description": "Evolves Duraludon into Archaludon when used."
     },
     "Metal Coat": {
-        "description": "Holder's Steel-type attacks have 1.2x power."
+        "description": "Holder's Steel-type attacks have 1.2× power."
     },
     "Metal Powder": {
         "description": "If held by a Ditto that hasn't Transformed, its Defense is doubled."
     },
     "Metronome": {
-        "description": "Damage of moves used on consecutive turns is increased. Max 2x after 5 turns."
+        "description": "Damage of moves used on consecutive turns is increased. Max 2× after 5 turns."
     },
     "Mewnium Z": {
         "description": "If held by a Mew with Psychic, it can use Genesis Supernova."
     },
     "Mewtwonite X": {
-        "description": "If held by a Mewtwo, this item allows it to Mega Evolve in battle."
+        "description": "If held by a Mewtwo, this item allows it to Mega Evolve in battle.",
+        "megas": [
+            {
+                "name": "Mewtwo-Mega-X",
+                "types": [
+                    "Psychic",
+                    "Fighting"
+                ],
+                "stats": "106/190/100/154/100/130",
+                "ability": "Steadfast"
+            }
+        ]
     },
     "Mewtwonite Y": {
-        "description": "If held by a Mewtwo, this item allows it to Mega Evolve in battle."
+        "description": "If held by a Mewtwo, this item allows it to Mega Evolve in battle.",
+        "megas": [
+            {
+                "name": "Mewtwo-Mega-Y",
+                "types": [
+                    "Psychic"
+                ],
+                "stats": "106/150/70/194/120/140",
+                "ability": "Insomnia"
+            }
+        ]
     },
     "Micle Berry": {
         "description": "Holder's next move has 1.2x accuracy when at 1/4 max HP or less. Single use."
@@ -807,7 +1389,7 @@
         "description": "Holder's Psychic-type attacks have 1.2x power. Judgment is Psychic type."
     },
     "Miracle Seed": {
-        "description": "Holder's Grass-type attacks have 1.2x power."
+        "description": "Holder's Grass-type attacks have 1.2× power."
     },
     "Mirror Herb": {
         "description": "When an opposing Pokemon raises a stat stage, the holder copies it. Single use."
@@ -822,10 +1404,10 @@
         "description": "Evolves certain species of Pokemon when used."
     },
     "Muscle Band": {
-        "description": "Holder's physical attacks have 1.1x power."
+        "description": "Holder's physical attacks have 1.1× power."
     },
     "Mystic Water": {
-        "description": "Holder's Water-type attacks have 1.2x power."
+        "description": "Holder's Water-type attacks have 1.2× power."
     },
     "Nanab Berry": {
         "description": "Cannot be eaten by the holder. No effect when eaten with Bug Bite or Pluck."
@@ -837,13 +1419,13 @@
         "description": "A Poke Ball that works especially well on Water- and Bug-type Pokemon."
     },
     "Never-Melt Ice": {
-        "description": "Holder's Ice-type attacks have 1.2x power."
+        "description": "Holder's Ice-type attacks have 1.2× power."
     },
     "Nomel Berry": {
         "description": "Cannot be eaten by the holder. No effect when eaten with Bug Bite or Pluck."
     },
     "Normal Gem": {
-        "description": "Holder's first successful Normal-type attack will have 1.3x power. Single use."
+        "description": "Holder's first successful Normal-type attack will have 1.3× power. Single use."
     },
     "Normalium Z": {
         "description": "If holder has a Normal move, this item allows it to use a Normal Z-Move."
@@ -885,7 +1467,18 @@
         "description": "Raises holder's Sp. Atk by 1 stage when at 1/4 max HP or less. Single use."
     },
     "Pidgeotite": {
-        "description": "If held by a Pidgeot, this item allows it to Mega Evolve in battle."
+        "description": "If held by a Pidgeot, this item allows it to Mega Evolve in battle.",
+        "megas": [
+            {
+                "name": "Pidgeot-Mega",
+                "types": [
+                    "Normal",
+                    "Flying"
+                ],
+                "stats": "83/80/80/135/80/121",
+                "ability": "No Guard"
+            }
+        ]
     },
     "Pikanium Z": {
         "description": "If held by a Pikachu with Volt Tackle, it can use Catastropika."
@@ -897,7 +1490,18 @@
         "description": "Cannot be eaten by the holder. No effect when eaten with Bug Bite or Pluck."
     },
     "Pinsirite": {
-        "description": "If held by a Pinsir, this item allows it to Mega Evolve in battle."
+        "description": "If held by a Pinsir, this item allows it to Mega Evolve in battle.",
+        "megas": [
+            {
+                "name": "Pinsir-Mega",
+                "types": [
+                    "Bug",
+                    "Flying"
+                ],
+                "stats": "65/155/120/65/90/105",
+                "ability": "Aerilate"
+            }
+        ]
     },
     "Pixie Plate": {
         "description": "Holder's Fairy-type attacks have 1.2x power. Judgment is Fairy type."
@@ -906,7 +1510,7 @@
         "description": "Can be revived into Archen."
     },
     "Poison Barb": {
-        "description": "Holder's Poison-type attacks have 1.2x power."
+        "description": "Holder's Poison-type attacks have 1.2× power."
     },
     "Poison Gem": {
         "description": "Holder's first successful Poison-type attack will have 1.3x power. Single use."
@@ -978,7 +1582,18 @@
         "description": "Holder's punch-based attacks have 1.1x power and do not make contact."
     },
     "Pyroarite": {
-        "description": "If held by a Pyroar, this item allows it to Mega Evolve in battle."
+        "description": "If held by a Pyroar, this item allows it to Mega Evolve in battle.",
+        "megas": [
+            {
+                "name": "Pyroar-Mega",
+                "types": [
+                    "Fire",
+                    "Normal"
+                ],
+                "stats": "86/88/92/129/86/126",
+                "ability": "Fire Mane"
+            }
+        ]
     },
     "Qualot Berry": {
         "description": "Cannot be eaten by the holder. No effect when eaten with Bug Bite or Pluck."
@@ -1068,7 +1683,18 @@
         "description": "If held by a Zacian, this item changes its forme to Crowned Sword."
     },
     "Sablenite": {
-        "description": "If held by a Sableye, this item allows it to Mega Evolve in battle."
+        "description": "If held by a Sableye, this item allows it to Mega Evolve in battle.",
+        "megas": [
+            {
+                "name": "Sableye-Mega",
+                "types": [
+                    "Dark",
+                    "Ghost"
+                ],
+                "stats": "50/85/125/85/115/20",
+                "ability": "Magic Bounce"
+            }
+        ]
     },
     "Sachet": {
         "description": "Evolves Spritzee into Aromatisse when traded."
@@ -1086,31 +1712,97 @@
         "description": "Raises holder's Speed by 1 stage when at 1/4 max HP or less. Single use."
     },
     "Salamencite": {
-        "description": "If held by a Salamence, this item allows it to Mega Evolve in battle."
+        "description": "If held by a Salamence, this item allows it to Mega Evolve in battle.",
+        "megas": [
+            {
+                "name": "Salamence-Mega",
+                "types": [
+                    "Dragon",
+                    "Flying"
+                ],
+                "stats": "95/145/130/120/90/120",
+                "ability": "Aerilate"
+            }
+        ]
     },
     "Sceptilite": {
-        "description": "If held by a Sceptile, this item allows it to Mega Evolve in battle."
+        "description": "If held by a Sceptile, this item allows it to Mega Evolve in battle.",
+        "megas": [
+            {
+                "name": "Sceptile-Mega",
+                "types": [
+                    "Grass",
+                    "Dragon"
+                ],
+                "stats": "70/110/75/145/85/145",
+                "ability": "Lightning Rod"
+            }
+        ]
     },
     "Scizorite": {
-        "description": "If held by a Scizor, this item allows it to Mega Evolve in battle."
+        "description": "If held by a Scizor, this item allows it to Mega Evolve in battle.",
+        "megas": [
+            {
+                "name": "Scizor-Mega",
+                "types": [
+                    "Bug",
+                    "Steel"
+                ],
+                "stats": "70/150/140/65/100/75",
+                "ability": "Technician"
+            }
+        ]
     },
     "Scolipite": {
-        "description": "If held by a Scolipede, this item allows it to Mega Evolve in battle."
+        "description": "If held by a Scolipede, this item allows it to Mega Evolve in battle.",
+        "megas": [
+            {
+                "name": "Scolipede-Mega",
+                "types": [
+                    "Bug",
+                    "Poison"
+                ],
+                "stats": "60/140/149/75/99/62",
+                "ability": "Shell Armor"
+            }
+        ]
     },
     "Scope Lens": {
         "description": "Holder's critical hit ratio is raised by 1 stage."
     },
     "Scraftinite": {
-        "description": "If held by a Scrafty, this item allows it to Mega Evolve in battle."
+        "description": "If held by a Scrafty, this item allows it to Mega Evolve in battle.",
+        "megas": [
+            {
+                "name": "Scrafty-Mega",
+                "types": [
+                    "Dark",
+                    "Fighting"
+                ],
+                "stats": "65/130/135/55/135/68",
+                "ability": "Intimidate"
+            }
+        ]
     },
     "Sea Incense": {
         "description": "Holder's Water-type attacks have 1.2x power."
     },
     "Sharp Beak": {
-        "description": "Holder's Flying-type attacks have 1.2x power."
+        "description": "Holder's Flying-type attacks have 1.2× power."
     },
     "Sharpedonite": {
-        "description": "If held by a Sharpedo, this item allows it to Mega Evolve in battle."
+        "description": "If held by a Sharpedo, this item allows it to Mega Evolve in battle.",
+        "megas": [
+            {
+                "name": "Sharpedo-Mega",
+                "types": [
+                    "Water",
+                    "Dark"
+                ],
+                "stats": "70/140/70/110/65/105",
+                "ability": "Strong Jaw"
+            }
+        ]
     },
     "Shed Shell": {
         "description": "Holder cannot be prevented from choosing to switch out by any effect."
@@ -1128,16 +1820,27 @@
         "description": "Halves damage taken from a supereffective Ground-type attack. Single use."
     },
     "Silk Scarf": {
-        "description": "Holder's Normal-type attacks have 1.2x power."
+        "description": "Holder's Normal-type attacks have 1.2× power."
     },
     "Silver Powder": {
-        "description": "Holder's Bug-type attacks have 1.2x power."
+        "description": "Holder's Bug-type attacks have 1.2× power."
     },
     "Sitrus Berry": {
         "description": "Restores 1/4 max HP when at 1/2 max HP or less. Single use."
     },
     "Skarmorite": {
-        "description": "If held by a Skarmory, this item allows it to Mega Evolve in battle."
+        "description": "If held by a Skarmory, this item allows it to Mega Evolve in battle.",
+        "megas": [
+            {
+                "name": "Skarmory-Mega",
+                "types": [
+                    "Steel",
+                    "Flying"
+                ],
+                "stats": "65/140/110/40/100/110",
+                "ability": "Stalwart"
+            }
+        ]
     },
     "Skull Fossil": {
         "description": "Can be revived into Cranidos."
@@ -1146,7 +1849,18 @@
         "description": "Holder's Flying-type attacks have 1.2x power. Judgment is Flying type."
     },
     "Slowbronite": {
-        "description": "If held by a Slowbro (not Galarian Slowbro), this item allows it to Mega Evolve."
+        "description": "If held by a Slowbro (not Galarian Slowbro), this item allows it to Mega Evolve.",
+        "megas": [
+            {
+                "name": "Slowbro-Mega",
+                "types": [
+                    "Water",
+                    "Psychic"
+                ],
+                "stats": "95/75/180/130/80/30",
+                "ability": "Shell Armor"
+            }
+        ]
     },
     "Smooth Rock": {
         "description": "Holder's use of Sandstorm lasts 8 turns instead of 5."
@@ -1158,7 +1872,7 @@
         "description": "Raises holder's Attack by 1 if hit by an Ice-type attack. Single use."
     },
     "Soft Sand": {
-        "description": "Holder's Ground-type attacks have 1.2x power."
+        "description": "Holder's Ground-type attacks have 1.2× power."
     },
     "Solganium Z": {
         "description": "Solgaleo or Dusk Mane Necrozma with Sunsteel Strike can use a special Z-Move."
@@ -1167,7 +1881,7 @@
         "description": "If held by a Latias/Latios, its Dragon- and Psychic-type moves have 1.2x power."
     },
     "Spell Tag": {
-        "description": "Holder's Ghost-type attacks have 1.2x power."
+        "description": "Holder's Ghost-type attacks have 1.2× power."
     },
     "Spelon Berry": {
         "description": "Cannot be eaten by the holder. No effect when eaten with Bug Bite or Pluck."
@@ -1185,7 +1899,18 @@
         "description": "Raises a random stat by 2 when at 1/4 max HP or less (not acc/eva). Single use."
     },
     "Starminite": {
-        "description": "If held by a Starmie, this item allows it to Mega Evolve in battle."
+        "description": "If held by a Starmie, this item allows it to Mega Evolve in battle.",
+        "megas": [
+            {
+                "name": "Starmie-Mega",
+                "types": [
+                    "Water",
+                    "Psychic"
+                ],
+                "stats": "60/100/105/130/105/120",
+                "ability": "Huge Power"
+            }
+        ]
     },
     "Star Sweet": {
         "description": "Evolves Milcery into Alcremie when held and spun around."
@@ -1197,7 +1922,18 @@
         "description": "If holder has a Steel move, this item allows it to use a Steel Z-Move."
     },
     "Steelixite": {
-        "description": "If held by a Steelix, this item allows it to Mega Evolve in battle."
+        "description": "If held by a Steelix, this item allows it to Mega Evolve in battle.",
+        "megas": [
+            {
+                "name": "Steelix-Mega",
+                "types": [
+                    "Steel",
+                    "Ground"
+                ],
+                "stats": "75/125/230/55/95/30",
+                "ability": "Sand Force"
+            }
+        ]
     },
     "Steel Memory": {
         "description": "Holder's Multi-Attack is Steel type."
@@ -1221,7 +1957,18 @@
         "description": "Evolves certain species of Pokemon when used."
     },
     "Swampertite": {
-        "description": "If held by a Swampert, this item allows it to Mega Evolve in battle."
+        "description": "If held by a Swampert, this item allows it to Mega Evolve in battle.",
+        "megas": [
+            {
+                "name": "Swampert-Mega",
+                "types": [
+                    "Water",
+                    "Ground"
+                ],
+                "stats": "100/150/110/95/110/70",
+                "ability": "Swift Swim"
+            }
+        ]
     },
     "Sweet Apple": {
         "description": "Evolves Applin into Appletun when used."
@@ -1563,10 +2310,21 @@
         "description": "Teaches certain Pokemon the move Body Press. One use."
     },
     "Twisted Spoon": {
-        "description": "Holder's Psychic-type attacks have 1.2x power."
+        "description": "Holder's Psychic-type attacks have 1.2× power."
     },
     "Tyranitarite": {
-        "description": "If held by a Tyranitar, this item allows it to Mega Evolve in battle."
+        "description": "If held by a Tyranitar, this item allows it to Mega Evolve in battle.",
+        "megas": [
+            {
+                "name": "Tyranitar-Mega",
+                "types": [
+                    "Rock",
+                    "Dark"
+                ],
+                "stats": "100/164/150/95/120/71",
+                "ability": "Sand Stream"
+            }
+        ]
     },
     "Ultra Ball": {
         "description": "An ultra-performance Ball that provides a higher catch rate than a Great Ball."
@@ -1584,10 +2342,32 @@
         "description": "The holder ignores rain- and sun-based effects."
     },
     "Venusaurite": {
-        "description": "If held by a Venusaur, this item allows it to Mega Evolve in battle."
+        "description": "If held by a Venusaur, this item allows it to Mega Evolve in battle.",
+        "megas": [
+            {
+                "name": "Venusaur-Mega",
+                "types": [
+                    "Grass",
+                    "Poison"
+                ],
+                "stats": "80/100/123/122/120/80",
+                "ability": "Thick Fat"
+            }
+        ]
     },
     "Victreebelite": {
-        "description": "If held by a Victreebel, this item allows it to Mega Evolve in battle."
+        "description": "If held by a Victreebel, this item allows it to Mega Evolve in battle.",
+        "megas": [
+            {
+                "name": "Victreebel-Mega",
+                "types": [
+                    "Grass",
+                    "Poison"
+                ],
+                "stats": "80/125/85/135/95/70",
+                "ability": "Innards Out"
+            }
+        ]
     },
     "Wacan Berry": {
         "description": "Halves damage taken from a supereffective Electric-type attack. Single use."
@@ -1626,13 +2406,13 @@
         "description": "Restores all lowered stat stages to 0 when one is less than 0. Single use."
     },
     "Wide Lens": {
-        "description": "The accuracy of attacks by the holder is 1.1x."
+        "description": "The accuracy of attacks by the holder is 1.1×."
     },
     "Wiki Berry": {
         "description": "Restores 1/3 max HP at 1/4 max HP or less; confuses if -SpA Nature. Single use."
     },
     "Wise Glasses": {
-        "description": "Holder's special attacks have 1.1x power."
+        "description": "Holder's special attacks have 1.1× power."
     },
     "Yache Berry": {
         "description": "Halves damage taken from a supereffective Ice-type attack. Single use."
@@ -1641,10 +2421,20 @@
         "description": "Holder's Electric-type attacks have 1.2x power. Judgment is Electric type."
     },
     "Zoom Lens": {
-        "description": "The accuracy of attacks by the holder is 1.2x if it moves after its target."
+        "description": "The accuracy of attacks by the holder is 1.2× if it moves after its target."
     },
     "Zygardite": {
-        "description": "If held by a Zygarde in Complete Forme, this item allows it to Mega Evolve in battle."
+        "description": "If held by a Zygarde in Complete Forme, this item allows it to Mega Evolve in battle.",
+        "megas": [
+            {
+                "name": "Zygarde-Mega",
+                "types": [
+                    "Dragon",
+                    "Ground"
+                ],
+                "stats": "216/70/91/216/85/100"
+            }
+        ]
     },
     "Berserk Gene": {
         "description": "(Gen 2) On switch-in, raises holder's Attack by 2 and confuses it. Single use."
@@ -1686,36 +2476,249 @@
         "description": "(Gen 2) Holder is cured if it is poisoned. Single use."
     },
     "Crucibellite": {
-        "description": "If held by a Crucibelle, this item allows it to Mega Evolve in battle."
+        "description": "If held by a Crucibelle, this item allows it to Mega Evolve in battle.",
+        "megas": [
+            {
+                "name": "Crucibelle-Mega",
+                "types": [
+                    "Rock",
+                    "Poison"
+                ],
+                "stats": "106/135/75/91/125/108",
+                "ability": "Magic Guard"
+            }
+        ]
     },
     "Vile Vial": {
         "description": "If held by a Venomicon, its Poison- and Flying-type attacks have 1.2x power."
     },
+    "Absolite Z": {
+        "description": "If held by an Absol, this item allows it to Mega Evolve into Mega Absol Z in battle.",
+        "megas": [
+            {
+                "name": "Absol-Mega-Z",
+                "types": [
+                    "Dark",
+                    "Ghost"
+                ],
+                "stats": "65/154/60/75/60/151",
+                "ability": "Sharpness"
+            }
+        ]
+    },
+    "Baxcalibrite": {
+        "description": "If held by a Baxcalibur, this item allows it to Mega Evolve in battle.",
+        "megas": [
+            {
+                "name": "Baxcalibur-Mega",
+                "types": [
+                    "Dragon",
+                    "Ice"
+                ],
+                "stats": "115/175/117/105/101/87",
+                "ability": "Thermal Exchange"
+            }
+        ]
+    },
     "Chimechite": {
-        "description": "If held by a Chimecho, this item allows it to Mega Evolve in battle."
+        "description": "If held by a Chimecho, this item allows it to Mega Evolve in battle.",
+        "megas": [
+            {
+                "name": "Chimecho-Mega",
+                "types": [
+                    "Psychic",
+                    "Steel"
+                ],
+                "stats": "75/50/110/135/120/65",
+                "ability": "Levitate"
+            }
+        ]
     },
     "Crabominite": {
-        "description": "If held by a Crabominable, this item allows it to Mega Evolve in battle."
+        "description": "If held by a Crabominable, this item allows it to Mega Evolve in battle.",
+        "megas": [
+            {
+                "name": "Crabominable-Mega",
+                "types": [
+                    "Fighting",
+                    "Ice"
+                ],
+                "stats": "97/157/122/62/107/33",
+                "ability": "Iron Fist"
+            }
+        ]
+    },
+    "Garchompite Z": {
+        "description": "If held by a Garchomp, this item allows it to Mega Evolve into Mega Garchomp Z.",
+        "megas": [
+            {
+                "name": "Garchomp-Mega-Z",
+                "types": [
+                    "Dragon"
+                ],
+                "stats": "108/130/85/141/85/151",
+                "ability": "Levitate"
+            }
+        ]
     },
     "Glimmoranite": {
-        "description": "If held by a Glimmora, this item allows it to Mega Evolve in battle."
+        "description": "If held by a Glimmora, this item allows it to Mega Evolve in battle.",
+        "megas": [
+            {
+                "name": "Glimmora-Mega",
+                "types": [
+                    "Rock",
+                    "Poison"
+                ],
+                "stats": "83/90/105/150/96/101",
+                "ability": "Adaptability"
+            }
+        ]
+    },
+    "Golisopite": {
+        "description": "If held by a Golisopod, this item allows it to Mega Evolve in battle.",
+        "megas": [
+            {
+                "name": "Golisopod-Mega",
+                "types": [
+                    "Bug",
+                    "Steel"
+                ],
+                "stats": "75/150/175/70/120/40",
+                "ability": "Tough Claws"
+            }
+        ]
     },
     "Golurkite": {
-        "description": "If held by a Golurk, this item allows it to Mega Evolve in battle."
+        "description": "If held by a Golurk, this item allows it to Mega Evolve in battle.",
+        "megas": [
+            {
+                "name": "Golurk-Mega",
+                "types": [
+                    "Ground",
+                    "Ghost"
+                ],
+                "stats": "89/159/105/70/105/55",
+                "ability": "Unseen Fist"
+            }
+        ]
+    },
+    "Heatranite": {
+        "description": "If held by a Heatran, this item allows it to Mega Evolve in battle.",
+        "megas": [
+            {
+                "name": "Heatran-Mega",
+                "types": [
+                    "Fire",
+                    "Steel"
+                ],
+                "stats": "91/120/106/175/141/67",
+                "ability": "Water Compaction"
+            }
+        ]
+    },
+    "Lucarionite Z": {
+        "description": "If held by a Lucario, this item allows it to Mega Evolve into Mega Lucario Z in battle.",
+        "megas": [
+            {
+                "name": "Lucario-Mega-Z",
+                "types": [
+                    "Fighting",
+                    "Steel"
+                ],
+                "stats": "70/100/70/164/70/151",
+                "ability": "Aura Guard"
+            }
+        ]
     },
     "Meowsticite": {
-        "description": "If held by a Meowstic, this item allows it to Mega Evolve in battle."
+        "description": "If held by a Meowstic, this item allows it to Mega Evolve in battle.",
+        "megas": [
+            {
+                "name": "Meowstic-Mega",
+                "forms": [
+                    "M",
+                    "F"
+                ],
+                "types": [
+                    "Psychic"
+                ],
+                "stats": "74/48/76/143/101/124",
+                "ability": "Trace"
+            }
+        ]
     },
     "Raichunite X": {
-        "description": "If held by a Raichu, this item allows it to Mega Evolve into Mega Raichu X in battle."
+        "description": "If held by a Raichu, this item allows it to Mega Evolve into Mega Raichu X in battle.",
+        "megas": [
+            {
+                "name": "Raichu-Mega-X",
+                "types": [
+                    "Electric"
+                ],
+                "stats": "60/135/95/90/95/110",
+                "ability": "Electric Surge"
+            }
+        ]
     },
     "Raichunite Y": {
-        "description": "If held by a Raichu, this item allows it to Mega Evolve into Mega Raichu Y in battle."
+        "description": "If held by a Raichu, this item allows it to Mega Evolve into Mega Raichu Y in battle.",
+        "megas": [
+            {
+                "name": "Raichu-Mega-Y",
+                "types": [
+                    "Electric"
+                ],
+                "stats": "60/100/55/160/80/130",
+                "ability": "No Guard"
+            }
+        ]
     },
     "Scovillainite": {
-        "description": "If held by a Scovillain, this item allows it to Mega Evolve in battle."
+        "description": "If held by a Scovillain, this item allows it to Mega Evolve in battle.",
+        "megas": [
+            {
+                "name": "Scovillain-Mega",
+                "types": [
+                    "Grass",
+                    "Fire"
+                ],
+                "stats": "65/138/85/138/85/75",
+                "ability": "Spicy Spray"
+            }
+        ]
     },
     "Staraptite": {
-        "description": "If held by a Staraptor, this item allows it to Mega Evolve in battle."
+        "description": "If held by a Staraptor, this item allows it to Mega Evolve in battle.",
+        "megas": [
+            {
+                "name": "Staraptor-Mega",
+                "types": [
+                    "Fighting",
+                    "Flying"
+                ],
+                "stats": "85/140/100/60/90/110",
+                "ability": "Contrary"
+            }
+        ]
+    },
+    "Tatsugirinite": {
+        "description": "If held by a Tatsugiri, this item allows it to Mega Evolve in battle.",
+        "megas": [
+            {
+                "name": "Tatsugiri-Mega",
+                "forms": [
+                    "Curly",
+                    "Droopy",
+                    "Stretchy"
+                ],
+                "types": [
+                    "Dragon",
+                    "Water"
+                ],
+                "stats": "68/65/90/135/125/92",
+                "ability": "Special Order"
+            }
+        ]
     }
 }

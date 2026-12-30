@@ -1,5 +1,23 @@
 # Changelog
 
+## v1.6.0
+
+**The data is now Regulation M-D** (`M-D+2026-12-14`, up from M-B). That covers both M-C and M-D: 55 more species, 12 more Megas (including the Z Megas, Mega Heatran, Latias, Latios and Tatsugiri), 30 items, 28 abilities and 25 moves, plus the balance changes made since — Rock Slide is 95% accurate with a 20% flinch, Metal Sound, Screech, Frost Breath and Steel Wing are 100% accurate, and Wish and Strength Sap drop to 8 PP. The export file is renamed `champions-logic.json`, matching its upstream name, so it no longer changes with each regulation. Limitless names were refreshed for the new forms.
+
+**Mega Stones show their Mega Evolution.** Hovering one stacks three tooltips: the item, the Mega Evolution it triggers, and that Mega's ability with its description. Abilities come from Champions, because Showdown's file still has placeholders for the newest Megas (Heatran-Mega as Flash Fire, where the game has Water Compaction). The build fails if any Champions stone and Mega do not link up.
+
+**Pokémon and item images are hoverable on every site**, with the same tooltips as the text: PokePaste sets, VR Pastes cards, Limitless team lists, standings and usage tables, and Showdown's team icons and battle sprites. On Showdown, which has its own hover box, ours is placed beside it. Cosmetic forms such as Gastrodon-East now resolve too.
+
+**Pokémon tooltips are bordered in their type color**, alternating between the two for a dual type.
+
+**VR Pastes (`vrpastes.com`) is supported**, in both views. It needed three things the other sites did not:
+
+- Its default Compact view shows the item only as an icon, so the icon had to be hoverable.
+- It titles a Floette-Eternal card just "Floette", so the form is read from the card's sprite. Matching the text alone would show the wrong stats.
+- It rewrites text in place when you switch language or toggle a Mega, so the scanner now keeps the page's own text nodes and rescans them when they change.
+
+Text is matched in English only there, but the images work in every language.
+
 ## v1.5.0
 
 **Form Pokémon and Mega Evolutions now work on Limitless, where none of them did.** The data libraries are keyed on Pokémon Showdown's species names — `Rotom-Wash`, `Raichu-Alola`, `Charizard-Mega-Y` — which is exactly what Showdown and PokePaste print. Limitless prints natural English form names instead: *Wash Rotom*, *Alolan Raichu*, *Mega Charizard Y*. The scanner matches literal text with no normalisation, so on Limitless every one of them was silently missing: no underline, no tooltip, and nothing on the page to suggest anything was wrong. Base species like Incineroar matched fine, which is what kept it hidden.

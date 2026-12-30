@@ -6,7 +6,7 @@
         "description": "This Pokemon's same-type attack bonus (STAB) is 2 instead of 1.5."
     },
     "Aerilate": {
-        "description": "This Pokemon's Normal-type moves become Flying type and have 1.2x power."
+        "description": "This Pokemon's Normal-type moves become Flying type and have 1.2× power."
     },
     "Aftermath": {
         "description": "If this Pokemon is KOed with a contact move, that move's user loses 1/4 its max HP."
@@ -15,7 +15,7 @@
         "description": "While this Pokemon is active, the effects of weather conditions are disabled."
     },
     "Analytic": {
-        "description": "This Pokemon's attacks have 1.3x power if it is the last to move in a turn."
+        "description": "This Pokemon's attacks have 1.3× power if it is the last to move in a turn."
     },
     "Anger Point": {
         "description": "If this Pokemon (not its substitute) takes a critical hit, its Attack is raised 12 stages."
@@ -75,7 +75,7 @@
         "description": "Prevents other Pokemon from lowering this Pokemon's Defense stat stage."
     },
     "Blaze": {
-        "description": "At 1/3 or less of its max HP, this Pokemon's offensive stat is 1.5x with Fire attacks."
+        "description": "At 1/3 or less of its max HP, this Pokemon's offensive stat is 1.5× with Fire attacks."
     },
     "Bulletproof": {
         "description": "This Pokemon is immune to bullet moves."
@@ -87,7 +87,7 @@
         "description": "This Pokemon's Attack is raised by 1 stage if it attacks and KOes another Pokemon."
     },
     "Chlorophyll": {
-        "description": "If Sunny Day is active, this Pokemon's Speed is doubled."
+        "description": "If Sun is active, this Pokemon's Speed is doubled."
     },
     "Clear Body": {
         "description": "Prevents other Pokemon from lowering this Pokemon's stat stages."
@@ -168,19 +168,19 @@
         "description": "On switch-in, Attack or Sp. Atk is raised 1 stage based on the foes' weaker Defense."
     },
     "Dragonize": {
-        "description": "This Pokemon's Normal-type moves become Dragon type and have 1.2x power."
+        "description": "This Pokemon's Normal-type moves become Dragon type and have 1.2× power."
     },
     "Dragon's Maw": {
         "description": "This Pokemon's offensive stat is multiplied by 1.5 while using a Dragon-type attack."
     },
     "Drizzle": {
-        "description": "On switch-in, this Pokemon summons Rain Dance."
+        "description": "On switch-in, this Pokemon summons Rain."
     },
     "Drought": {
-        "description": "On switch-in, this Pokemon summons Sunny Day."
+        "description": "On switch-in, this Pokemon summons Sun."
     },
     "Dry Skin": {
-        "description": "This Pokemon is healed 1/4 by Water, 1/8 by Rain; is hurt 1.25x by Fire, 1/8 by Sun."
+        "description": "This Pokemon is healed 1/4 by Water, 1/8 by Rain; is hurt 1.25× by Fire, 1/8 by Sun."
     },
     "Early Bird": {
         "description": "This Pokemon's sleep counter drops by 2 instead of 1."
@@ -213,7 +213,7 @@
         "description": "This Pokemon switches out when it reaches 1/2 or less of its maximum HP."
     },
     "Fairy Aura": {
-        "description": "While this Pokemon is active, a Fairy move used by any Pokemon has 1.33x power."
+        "description": "While this Pokemon is active, a Fairy move used by any Pokemon has 1.33× power."
     },
     "Filter": {
         "description": "This Pokemon receives 3/4 damage from supereffective attacks."
@@ -225,7 +225,7 @@
         "description": "While this Pokemon is burned, its special attacks have 1.5x power."
     },
     "Flash Fire": {
-        "description": "This Pokemon's Fire attacks do 1.5x damage if hit by one Fire move; Fire immunity."
+        "description": "Fire immunity; when hit by a Fire move, gains Fire Boost (its Fire attacks do 1.5× damage), which persists through Mega Evolution."
     },
     "Flower Gift": {
         "description": "If user is Cherrim and Sunny Day is active, it and allies' Attack and Sp. Def are 1.5x."
@@ -234,7 +234,7 @@
         "description": "This side's Grass types can't have stats lowered or status inflicted by other Pokemon."
     },
     "Fluffy": {
-        "description": "This Pokemon takes 1/2 damage from contact moves, 2x damage from Fire moves."
+        "description": "This Pokemon takes 1/2 damage from contact moves, 2× damage from Fire moves."
     },
     "Forecast": {
         "description": "Castform's type changes to the current weather condition's type, except Sandstorm."
@@ -288,7 +288,7 @@
         "description": "When hit after Surf/Dive, attacker takes 1/4 max HP and -1 Defense or paralysis."
     },
     "Guts": {
-        "description": "If this Pokemon is statused, its Attack is 1.5x; ignores burn halving physical damage."
+        "description": "If this Pokemon is statused, its Attack is 1.5×; ignores burn halving physical damage."
     },
     "Hadron Engine": {
         "description": "On switch-in, summons Electric Terrain. During Electric Terrain, Sp. Atk is 1.3333x."
@@ -318,10 +318,10 @@
         "description": "If Morpeko, it changes between Full Belly and Hangry Mode at the end of each turn."
     },
     "Hustle": {
-        "description": "This Pokemon's Attack is 1.5x and accuracy of its physical attacks is 0.8x."
+        "description": "This Pokemon's Attack is 1.5× and accuracy of its physical attacks is 0.8×."
     },
     "Hydration": {
-        "description": "This Pokemon has its status cured at the end of each turn if Rain Dance is active."
+        "description": "This Pokemon has its status cured at the end of each turn if Rain is active."
     },
     "Hyper Cutter": {
         "description": "Prevents other Pokemon from lowering this Pokemon's Attack stat stage."
@@ -369,7 +369,7 @@
         "description": "Pokemon making contact with this Pokemon lose 1/8 of their max HP."
     },
     "Iron Fist": {
-        "description": "This Pokemon's punch-based attacks have 1.2x power. Sucker Punch is not boosted."
+        "description": "This Pokemon's punch-based attacks have 1.2× power. Sucker Punch is not boosted."
     },
     "Justified": {
         "description": "This Pokemon's Attack is raised by 1 stage after it is damaged by a Dark-type move."
@@ -381,7 +381,7 @@
         "description": "This Pokemon's held item has no effect, except Macho Brace. Fling cannot be used."
     },
     "Leaf Guard": {
-        "description": "If Sunny Day is active, this Pokemon cannot be statused and Rest will fail for it."
+        "description": "If Sun is active, this Pokemon cannot be statused and Rest will fail for it."
     },
     "Levitate": {
         "description": "This Pokemon is immune to Ground; Gravity/Ingrain/Smack Down/Iron Ball nullify it."
@@ -429,10 +429,10 @@
         "description": "If this Pokemon has a non-volatile status condition, its Defense is multiplied by 1.5."
     },
     "Mega Launcher": {
-        "description": "This Pokemon's pulse moves have 1.5x power. Heal Pulse heals 3/4 target's max HP."
+        "description": "This Pokemon's pulse moves have 1.5× power. Heal Pulse heals 3/4 target's max HP."
     },
     "Mega Sol": {
-        "description": "This Pokemon's moves are used as if the effects of Sunny Day were active."
+        "description": "This Pokemon's moves are used as if the effects of Sun were active."
     },
     "Merciless": {
         "description": "This Pokemon's attacks are critical hits if the target is poisoned."
@@ -444,7 +444,7 @@
         "description": "Fighting, Normal moves hit Ghost. Accuracy can't be lowered, ignores evasiveness."
     },
     "Minus": {
-        "description": "If an active ally has this Ability or the Plus Ability, this Pokemon's Sp. Atk is 1.5x."
+        "description": "If an active ally has this Ability or the Plus Ability, this Pokemon's Sp. Atk is 1.5×."
     },
     "Mirror Armor": {
         "description": "If this Pokemon's stat stages would be lowered, the attacker's are lowered instead."
@@ -504,7 +504,7 @@
         "description": "This Pokemon is immune to powder moves, Sandstorm damage, and Effect Spore."
     },
     "Overgrow": {
-        "description": "At 1/3 or less of its max HP, this Pokemon's offensive stat is 1.5x with Grass attacks."
+        "description": "At 1/3 or less of its max HP, this Pokemon's offensive stat is 1.5× with Grass attacks."
     },
     "Own Tempo": {
         "description": "This Pokemon cannot be confused. Immune to Intimidate."
@@ -528,10 +528,10 @@
         "description": "This Pokemon's contact moves ignore a target's protection and deal 1/4 the usual damage."
     },
     "Pixilate": {
-        "description": "This Pokemon's Normal-type moves become Fairy type and have 1.2x power."
+        "description": "This Pokemon's Normal-type moves become Fairy type and have 1.2× power."
     },
     "Plus": {
-        "description": "If an active ally has this Ability or the Minus Ability, this Pokemon's Sp. Atk is 1.5x."
+        "description": "If an active ally has this Ability or the Minus Ability, this Pokemon's Sp. Atk is 1.5×."
     },
     "Poison Heal": {
         "description": "This Pokemon is healed by 1/8 of its max HP each turn when poisoned; no HP loss."
@@ -579,7 +579,7 @@
         "description": "On switch-in, this Pokemon summons Psychic Terrain."
     },
     "Punk Rock": {
-        "description": "This Pokemon receives 1/2 damage from sound moves. Its own have 1.3x power."
+        "description": "This Pokemon receives 1/2 damage from sound moves. Its own have 1.3× power."
     },
     "Pure Power": {
         "description": "This Pokemon's Attack is doubled."
@@ -597,10 +597,10 @@
         "description": "This Pokemon has a 30% chance to move first in its priority bracket with attacking moves."
     },
     "Quick Feet": {
-        "description": "If this Pokemon is statused, its Speed is 1.5x; ignores Speed drop from paralysis."
+        "description": "If this Pokemon is statused, its Speed is 1.5×; ignores Speed drop from paralysis."
     },
     "Rain Dish": {
-        "description": "If Rain Dance is active, this Pokemon heals 1/16 of its max HP each turn."
+        "description": "If Rain is active, this Pokemon heals 1/16 of its max HP each turn."
     },
     "Rattled": {
         "description": "Speed is raised 1 stage if hit by a Bug-, Dark-, or Ghost-type attack, or Intimidated."
@@ -609,10 +609,10 @@
         "description": "This Pokemon copies the Ability of an ally that faints."
     },
     "Reckless": {
-        "description": "This Pokemon's attacks with recoil or crash damage have 1.2x power; not Struggle."
+        "description": "This Pokemon's attacks with recoil or crash damage have 1.2× power; not Struggle."
     },
     "Refrigerate": {
-        "description": "This Pokemon's Normal-type moves become Ice type and have 1.2x power."
+        "description": "This Pokemon's Normal-type moves become Ice type and have 1.2× power."
     },
     "Regenerator": {
         "description": "This Pokemon restores 1/3 of its maximum HP, rounded down, when it switches out."
@@ -621,7 +621,7 @@
         "description": "When this Pokemon eats certain Berries, the effects are doubled."
     },
     "Rivalry": {
-        "description": "This Pokemon's attacks do 1.25x on same gender targets; 0.75x on opposite gender."
+        "description": "This Pokemon's attacks do 1.25× on same gender targets; 0.75× on opposite gender."
     },
     "RKS System": {
         "description": "If this Pokemon is a Silvally, its type changes to match its held Memory."
@@ -636,10 +636,10 @@
         "description": "Pokemon making contact with this Pokemon lose 1/8 of their max HP."
     },
     "Run Away": {
-        "description": "No competitive use."
+        "description": "This Pokemon cannot be trapped: it ignores any effect that would prevent it from switching out."
     },
     "Sand Force": {
-        "description": "This Pokemon's Ground/Rock/Steel attacks do 1.3x in Sandstorm; immunity to it."
+        "description": "This Pokemon's Ground/Rock/Steel attacks do 1.3× in Sandstorm; immunity to it."
     },
     "Sand Rush": {
         "description": "If Sandstorm is active, this Pokemon's Speed is doubled; immunity to Sandstorm."
@@ -651,7 +651,7 @@
         "description": "On switch-in, this Pokemon summons Sandstorm."
     },
     "Sand Veil": {
-        "description": "If Sandstorm is active, this Pokemon's evasiveness is 1.25x; immunity to Sandstorm."
+        "description": "If Sandstorm is active, this Pokemon's evasiveness is 1.25×; immunity to Sandstorm."
     },
     "Sap Sipper": {
         "description": "This Pokemon's Attack is raised 1 stage if hit by a Grass move; Grass immunity."
@@ -684,7 +684,7 @@
         "description": "This Pokemon has a 33% chance to have its status cured at the end of each turn."
     },
     "Sheer Force": {
-        "description": "This Pokemon's attacks with secondary effects have 1.3x power; nullifies the effects."
+        "description": "This Pokemon's attacks with secondary effects have 1.3× power; nullifies the effects."
     },
     "Shell Armor": {
         "description": "This Pokemon cannot be struck by a critical hit."
@@ -711,13 +711,13 @@
         "description": "If this Pokemon strikes with a critical hit, the damage is multiplied by 1.5."
     },
     "Snow Cloak": {
-        "description": "If Snow is active, this Pokemon's evasiveness is 1.25x."
+        "description": "If Snow is active, this Pokemon's evasiveness is 1.25×."
     },
     "Snow Warning": {
         "description": "On switch-in, this Pokemon summons Snow."
     },
     "Solar Power": {
-        "description": "If Sunny Day is active, this Pokemon's Sp. Atk is 1.5x; loses 1/8 max HP per turn."
+        "description": "If Sun is active, this Pokemon's Sp. Atk is 1.5×; loses 1/8 max HP per turn."
     },
     "Solid Rock": {
         "description": "This Pokemon receives 3/4 damage from supereffective attacks."
@@ -741,7 +741,7 @@
         "description": "This Pokemon moves last among Pokemon using the same or greater priority moves."
     },
     "Stalwart": {
-        "description": "This Pokemon's moves cannot be redirected to a different target by any effect."
+        "description": "This Pokemon's moves ignore substitutes and cannot be redirected by any effect."
     },
     "Stamina": {
         "description": "This Pokemon's Defense is raised by 1 stage after it is damaged by a move."
@@ -774,7 +774,7 @@
         "description": "This Pokemon draws Water moves to itself to raise Sp. Atk by 1; Water immunity."
     },
     "Strong Jaw": {
-        "description": "This Pokemon's bite-based attacks have 1.5x power. Bug Bite is not boosted."
+        "description": "This Pokemon's bite-based attacks have 1.5× power. Bug Bite is not boosted."
     },
     "Sturdy": {
         "description": "If this Pokemon is at full HP, it survives one hit with at least 1 HP. Immune to OHKO."
@@ -795,13 +795,13 @@
         "description": "If Electric Terrain is active, this Pokemon's Speed is doubled."
     },
     "Swarm": {
-        "description": "At 1/3 or less of its max HP, this Pokemon's offensive stat is 1.5x with Bug attacks."
+        "description": "At 1/3 or less of its max HP, this Pokemon's offensive stat is 1.5× with Bug attacks."
     },
     "Sweet Veil": {
         "description": "This Pokemon and its allies cannot fall asleep; those already asleep do not wake up."
     },
     "Swift Swim": {
-        "description": "If Rain Dance is active, this Pokemon's Speed is doubled."
+        "description": "If Rain is active, this Pokemon's Speed is doubled."
     },
     "Sword of Ruin": {
         "description": "Active Pokemon without this Ability have their Defense multiplied by 0.75."
@@ -822,7 +822,7 @@
         "description": "Pokemon making contact with this Pokemon have their Speed lowered by 1 stage."
     },
     "Technician": {
-        "description": "This Pokemon's moves of 60 power or less have 1.5x power, including Struggle."
+        "description": "This Pokemon's moves of 60 power or less have 1.5× power, including Struggle."
     },
     "Telepathy": {
         "description": "This Pokemon does not take damage from attacks made by its allies."
@@ -849,13 +849,13 @@
         "description": "This Pokemon's attacks that are not very effective on a target deal double damage."
     },
     "Torrent": {
-        "description": "At 1/3 or less of its max HP, this Pokemon's offensive stat is 1.5x with Water attacks."
+        "description": "At 1/3 or less of its max HP, this Pokemon's offensive stat is 1.5× with Water attacks."
     },
     "Tough Claws": {
         "description": "This Pokemon's contact moves have their power multiplied by 1.3."
     },
     "Toxic Boost": {
-        "description": "While this Pokemon is poisoned, its physical attacks have 1.5x power."
+        "description": "While this Pokemon is poisoned, its physical attacks have 2× power."
     },
     "Toxic Chain": {
         "description": "This Pokemon's attacks have a 30% chance of badly poisoning."
@@ -909,7 +909,7 @@
         "description": "This Pokemon heals 1/4 of its max HP when hit by Water moves; Water immunity."
     },
     "Water Bubble": {
-        "description": "This Pokemon's Water power is 2x; it can't be burned; Fire power against it is halved."
+        "description": "This Pokemon's Water power is 2×; it can't be burned; Fire power against it is halved."
     },
     "Water Compaction": {
         "description": "This Pokemon's Defense is raised 2 stages after it is damaged by a Water-type move."
@@ -956,10 +956,16 @@
     "Persistent": {
         "description": "When used, Gravity/Heal Block/Safeguard/Tailwind/Room effects last 2 more turns."
     },
+    "Aura Guard": {
+        "description": "This Pokemon receives 1/2 damage from contact moves."
+    },
     "Eelevate": {
         "description": "This Pokemon is immune to Ground; +1 to highest stat if it KOes another Pokemon."
     },
     "Fire Mane": {
         "description": "This Pokemon's offensive stat is multiplied by 1.5 while using a Fire-type attack."
+    },
+    "Special Order": {
+        "description": "On switch-in, this Pokemon's Sp. Atk is raised by 1 stage."
     }
 }

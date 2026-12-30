@@ -476,7 +476,7 @@
         "accuracy": 100,
         "pp": 12,
         "priority": 0,
-        "description": "50% psn. 2x power if target already poisoned."
+        "description": "50% psn. 2× power if target already poisoned."
     },
     "Barrage": {
         "type": "Normal",
@@ -1086,7 +1086,7 @@
         "accuracy": true,
         "pp": 20,
         "priority": 0,
-        "description": "+1 SpD, user's next Electric move 2x power."
+        "description": "+1 SpD, user's next Electric move 2× power."
     },
     "Charge Beam": {
         "type": "Electric",
@@ -1288,7 +1288,7 @@
         "accuracy": 100,
         "pp": 12,
         "priority": 0,
-        "description": "If hit by an attack, returns 1.5x damage.",
+        "description": "If hit by an attack, returns 1.5× damage.",
         "contact": true
     },
     "Confide": {
@@ -1345,7 +1345,7 @@
         "category": "Status",
         "basePower": 0,
         "accuracy": true,
-        "pp": 30,
+        "pp": 20,
         "priority": 0,
         "description": "Changes user's type to match its first move."
     },
@@ -1354,7 +1354,7 @@
         "category": "Status",
         "basePower": 0,
         "accuracy": true,
-        "pp": 30,
+        "pp": 20,
         "priority": 0,
         "description": "Changes user's type to resist target's last move."
     },
@@ -1439,7 +1439,7 @@
         "category": "Status",
         "basePower": 0,
         "accuracy": 100,
-        "pp": 10,
+        "pp": 12,
         "priority": 0,
         "description": "Swaps user's field effects with the opposing side."
     },
@@ -1526,7 +1526,7 @@
         "category": "Physical",
         "basePower": 0,
         "accuracy": 100,
-        "pp": 5,
+        "pp": 8,
         "priority": 0,
         "description": "More power the more HP the target has left.",
         "contact": true
@@ -1749,7 +1749,7 @@
         "category": "Status",
         "basePower": 0,
         "accuracy": 100,
-        "pp": 10,
+        "pp": 12,
         "priority": 0,
         "description": "User and ally's Abilities become target's Ability."
     },
@@ -1810,9 +1810,12 @@
         "category": "Physical",
         "basePower": 120,
         "accuracy": 100,
-        "pp": 5,
+        "pp": 8,
         "priority": 0,
         "description": "User's Electric type: typeless; must be Electric.",
+        "classifications": [
+            "Punching"
+        ],
         "contact": true
     },
     "Double Slap": {
@@ -1913,7 +1916,7 @@
         "category": "Special",
         "basePower": 150,
         "accuracy": 100,
-        "pp": 5,
+        "pp": 8,
         "priority": 0,
         "description": "Less power as user's HP decreases. Hits foe(s)."
     },
@@ -2032,7 +2035,7 @@
         "category": "Physical",
         "basePower": 80,
         "accuracy": 100,
-        "pp": 10,
+        "pp": 12,
         "priority": 0,
         "description": "100% chance to lower the target's Speed by 1."
     },
@@ -2303,7 +2306,7 @@
         "accuracy": 100,
         "pp": 12,
         "priority": 0,
-        "description": "User on Psychic Terrain: 1.5x power, hits foes."
+        "description": "User on Psychic Terrain: 1.5× power, hits foes."
     },
     "Explosion": {
         "type": "Normal",
@@ -2902,7 +2905,7 @@
         "type": "Ice",
         "category": "Special",
         "basePower": 60,
-        "accuracy": 90,
+        "accuracy": 100,
         "pp": 12,
         "priority": 0,
         "description": "Always results in a critical hit."
@@ -3086,9 +3089,9 @@
         "category": "Physical",
         "basePower": 120,
         "accuracy": 100,
-        "pp": 5,
+        "pp": 8,
         "priority": 0,
-        "description": "User takes sure-hit 2x damage until its next turn.",
+        "description": "User takes sure-hit 2× damage until its next turn.",
         "contact": true
     },
     "Glare": {
@@ -3463,7 +3466,7 @@
         "accuracy": 100,
         "pp": 12,
         "priority": 0,
-        "description": "Target: 100% -1 Def. During Gravity: 1.5x power."
+        "description": "Target: 100% -1 Def. During Gravity: 1.5× power."
     },
     "Gravity": {
         "type": "Psychic",
@@ -3472,7 +3475,7 @@
         "accuracy": true,
         "pp": 8,
         "priority": 0,
-        "description": "5 turns: no Ground immunities, 1.67x accuracy."
+        "description": "5 turns: no Ground immunities, 1.67× accuracy."
     },
     "Growl": {
         "type": "Normal",
@@ -3793,7 +3796,7 @@
         "accuracy": true,
         "pp": 20,
         "priority": 5,
-        "description": "One adjacent ally's move power is 1.5x this turn."
+        "description": "One adjacent ally's move power is 1.5× this turn."
     },
     "Hex": {
         "type": "Ghost",
@@ -4313,7 +4316,7 @@
         "accuracy": 100,
         "pp": 16,
         "priority": 0,
-        "description": "30% burn. 2x power if target is already statused."
+        "description": "30% burn. 2× power if target is already statused."
     },
     "Inferno": {
         "type": "Fire",
@@ -4413,7 +4416,7 @@
         "category": "Physical",
         "basePower": 80,
         "accuracy": 100,
-        "pp": 10,
+        "pp": 12,
         "priority": 0,
         "description": "Prevents both user and target from switching out.",
         "classifications": [
@@ -4500,7 +4503,7 @@
         "accuracy": 100,
         "pp": 20,
         "priority": 0,
-        "description": "1.5x damage if foe holds an item. Removes item.",
+        "description": "1.5× damage if foe holds an item. Removes item.",
         "contact": true
     },
     "Kowtow Cleave": {
@@ -4541,7 +4544,7 @@
         "accuracy": 100,
         "pp": 8,
         "priority": 0,
-        "description": "2x power if the user had a stat lowered this turn.",
+        "description": "2× power if the user had a stat lowered this turn.",
         "contact": true
     },
     "Last Resort": {
@@ -4808,7 +4811,7 @@
         "category": "Special",
         "basePower": 95,
         "accuracy": 100,
-        "pp": 5,
+        "pp": 8,
         "priority": 0,
         "description": "50% chance to lower the target's Sp. Def by 1."
     },
@@ -4878,7 +4881,7 @@
         "category": "Special",
         "basePower": 100,
         "accuracy": 75,
-        "pp": 5,
+        "pp": 8,
         "priority": 0,
         "description": "Traps and damages the target for 4-5 turns."
     },
@@ -5238,7 +5241,7 @@
         "accuracy": 100,
         "pp": 12,
         "priority": 0,
-        "description": "If hit by an attack, returns 1.5x damage."
+        "description": "If hit by an attack, returns 1.5× damage."
     },
     "Metal Claw": {
         "type": "Steel",
@@ -5254,7 +5257,7 @@
         "type": "Steel",
         "category": "Status",
         "basePower": 0,
-        "accuracy": 85,
+        "accuracy": 100,
         "pp": 20,
         "priority": 0,
         "description": "Lowers the target's Sp. Def by 2.",
@@ -5265,9 +5268,9 @@
     "Meteor Assault": {
         "type": "Fighting",
         "category": "Physical",
-        "basePower": 150,
+        "basePower": 170,
         "accuracy": 100,
-        "pp": 5,
+        "pp": 8,
         "priority": 0,
         "description": "User cannot move next turn."
     },
@@ -5320,7 +5323,7 @@
         "category": "Status",
         "basePower": 0,
         "accuracy": true,
-        "pp": 5,
+        "pp": 8,
         "priority": 0,
         "description": "Heals the user by 50% of its max HP.",
         "classifications": [
@@ -5413,7 +5416,7 @@
         "category": "Special",
         "basePower": 95,
         "accuracy": 100,
-        "pp": 5,
+        "pp": 8,
         "priority": 0,
         "description": "50% chance to lower the target's Sp. Atk by 1.",
         "classifications": [
@@ -5427,7 +5430,7 @@
         "accuracy": 100,
         "pp": 8,
         "priority": 0,
-        "description": "User faints. User on Misty Terrain: 1.5x power.",
+        "description": "User faints. User on Misty Terrain: 1.5× power.",
         "classifications": [
             "Explosive"
         ]
@@ -5769,7 +5772,7 @@
         "category": "Status",
         "basePower": 0,
         "accuracy": 100,
-        "pp": 15,
+        "pp": 16,
         "priority": 0,
         "description": "Traps target, lowers Def and SpD by 1 each turn."
     },
@@ -5796,7 +5799,7 @@
         "category": "Physical",
         "basePower": 80,
         "accuracy": 100,
-        "pp": 10,
+        "pp": 12,
         "priority": 0,
         "description": "Curly|Droopy|Stretchy eaten: +1 Atk|Def|Spe."
     },
@@ -5827,7 +5830,7 @@
         "category": "Special",
         "basePower": 80,
         "accuracy": 100,
-        "pp": 10,
+        "pp": 12,
         "priority": 0,
         "description": "No additional effect. Hits foe(s).",
         "classifications": [
@@ -6093,7 +6096,8 @@
         "priority": 0,
         "description": "If the target is an ally, heals 50% of its max HP.",
         "classifications": [
-            "Ball & Bomb"
+            "Ball & Bomb",
+            "Healing"
         ]
     },
     "Poltergeist": {
@@ -6173,7 +6177,7 @@
         "category": "Status",
         "basePower": 0,
         "accuracy": true,
-        "pp": 12,
+        "pp": 10,
         "priority": 0,
         "description": "Switches user's Attack and Defense stats."
     },
@@ -6461,7 +6465,7 @@
         "category": "Physical",
         "basePower": 120,
         "accuracy": 90,
-        "pp": 5,
+        "pp": 8,
         "priority": 0,
         "description": "10% chance to burn the target. Thaws user.",
         "classifications": [
@@ -6758,7 +6762,7 @@
         "accuracy": 100,
         "pp": 20,
         "priority": 0,
-        "description": "2x power if target is grounded in Electric Terrain."
+        "description": "2× power if target is grounded in Electric Terrain."
     },
     "Roar": {
         "type": "Normal",
@@ -6816,10 +6820,10 @@
         "type": "Rock",
         "category": "Physical",
         "basePower": 75,
-        "accuracy": 90,
+        "accuracy": 95,
         "pp": 12,
         "priority": 0,
-        "description": "30% chance to make the foe(s) flinch."
+        "description": "20% chance to make the foe(s) flinch."
     },
     "Rock Smash": {
         "type": "Fighting",
@@ -7000,7 +7004,7 @@
         "accuracy": true,
         "pp": 8,
         "priority": 0,
-        "description": "For 5 turns, a sandstorm rages. Rock: 1.5x SpD.",
+        "description": "For 5 turns, a sandstorm rages. Rock: 1.5× SpD.",
         "classifications": [
             "Wind"
         ]
@@ -7082,7 +7086,7 @@
         "type": "Normal",
         "category": "Status",
         "basePower": 0,
-        "accuracy": 85,
+        "accuracy": 100,
         "pp": 20,
         "priority": 0,
         "description": "Lowers the target's Defense by 2.",
@@ -7320,7 +7324,7 @@
         "category": "Status",
         "basePower": 0,
         "accuracy": true,
-        "pp": 10,
+        "pp": 12,
         "priority": 0,
         "description": "Raises the user's Speed by 2 and Attack by 1."
     },
@@ -7507,7 +7511,7 @@
     "Slash": {
         "type": "Normal",
         "category": "Physical",
-        "basePower": 70,
+        "basePower": 80,
         "accuracy": 100,
         "pp": 20,
         "priority": 0,
@@ -7649,9 +7653,9 @@
     "Snipe Shot": {
         "type": "Water",
         "category": "Special",
-        "basePower": 80,
+        "basePower": 85,
         "accuracy": 100,
-        "pp": 15,
+        "pp": 16,
         "priority": 0,
         "description": "High critical hit ratio. Cannot be redirected."
     },
@@ -7674,7 +7678,7 @@
         "accuracy": true,
         "pp": 8,
         "priority": 0,
-        "description": "For 5 turns, snow falls. Ice: 1.5x Def."
+        "description": "For 5 turns, snow falls. Ice: 1.5× Def."
     },
     "Soak": {
         "type": "Water",
@@ -7690,7 +7694,7 @@
         "category": "Status",
         "basePower": 0,
         "accuracy": true,
-        "pp": 8,
+        "pp": 5,
         "priority": 0,
         "description": "Heals the user by 50% of its max HP.",
         "classifications": [
@@ -7921,7 +7925,7 @@
         "category": "Status",
         "basePower": 0,
         "accuracy": 100,
-        "pp": 16,
+        "pp": 15,
         "priority": 0,
         "description": "Causes the target to fall asleep.",
         "classifications": [
@@ -8000,7 +8004,7 @@
         "type": "Steel",
         "category": "Physical",
         "basePower": 70,
-        "accuracy": 90,
+        "accuracy": 100,
         "pp": 20,
         "priority": 0,
         "description": "10% chance to raise the user's Defense by 1.",
@@ -8118,7 +8122,7 @@
         "category": "Status",
         "basePower": 0,
         "accuracy": 100,
-        "pp": 12,
+        "pp": 8,
         "priority": 0,
         "description": "User heals HP=target's Atk stat. Lowers Atk by 1.",
         "classifications": [
@@ -8160,7 +8164,7 @@
         "accuracy": true,
         "pp": 12,
         "priority": 0,
-        "description": "Fails unless the user has a berry. User eats Berry, Def +2."
+        "description": "Fails unless a Berry is held. User eats Berry, Def +2."
     },
     "Stun Spore": {
         "type": "Grass",
@@ -8685,7 +8689,7 @@
         "category": "Special",
         "basePower": 80,
         "accuracy": 90,
-        "pp": 15,
+        "pp": 16,
         "priority": 0,
         "description": "Traps and damages the target for 4-5 turns."
     },
@@ -8990,7 +8994,7 @@
         "accuracy": 100,
         "pp": 16,
         "priority": 3,
-        "description": "100% flinch. Fails unless target using priority.",
+        "description": "100% flinch. Fails unless target using priority attack.",
         "contact": true
     },
     "Uproar": {
@@ -9320,7 +9324,7 @@
         "category": "Status",
         "basePower": 0,
         "accuracy": true,
-        "pp": 12,
+        "pp": 8,
         "priority": 0,
         "description": "Next turn, 50% of the user's max HP is restored.",
         "classifications": [
@@ -9442,7 +9446,7 @@
         "category": "Physical",
         "basePower": 80,
         "accuracy": 100,
-        "pp": 10,
+        "pp": 12,
         "priority": 0,
         "description": "30% chance to make the target flinch.",
         "contact": true

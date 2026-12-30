@@ -1,8 +1,8 @@
 {
   "manifest_version": 3,
   "name": "VGC Tooltips",
-  "version": "1.5.0",
-  "description": "Hover over Pokemon, moves, items, abilities, and Stat Alignments on Pokemon Showdown, PokePaste, and Limitless to see their VGC data.",
+  "version": "1.6.0",
+  "description": "Hover Pokemon, moves, items, abilities, and Stat Alignments on Showdown, PokePaste, VR Pastes, and Limitless to see their VGC data.",
   "browser_specific_settings": {
     "gecko": {
       "id": "vgc-tooltips@pizzacatz.github.io",
@@ -35,6 +35,8 @@
         "*://play.pokemonshowdown.com/*",
         "*://pokepast.es/*",
         "*://www.pokepast.es/*",
+        "*://vrpastes.com/*",
+        "*://www.vrpastes.com/*",
         "*://play.limitlesstcg.com/*",
         "*://limitlessvgc.com/*",
         "*://www.limitlessvgc.com/*",
@@ -63,6 +65,8 @@
         "*://play.pokemonshowdown.com/*",
         "*://pokepast.es/*",
         "*://www.pokepast.es/*",
+        "*://vrpastes.com/*",
+        "*://www.vrpastes.com/*",
         "*://play.limitlesstcg.com/*",
         "*://limitlessvgc.com/*",
         "*://www.limitlessvgc.com/*",

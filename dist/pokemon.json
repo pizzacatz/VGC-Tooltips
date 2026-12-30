@@ -9702,6 +9702,1074 @@
         ],
         "stats": "100/100/100/100/100/100"
     },
+    "Unown-A": {
+        "types": [
+            "Psychic"
+        ],
+        "stats": "48/72/48/72/48/48"
+    },
+    "Unown-B": {
+        "types": [
+            "Psychic"
+        ],
+        "stats": "48/72/48/72/48/48"
+    },
+    "Unown-C": {
+        "types": [
+            "Psychic"
+        ],
+        "stats": "48/72/48/72/48/48"
+    },
+    "Unown-D": {
+        "types": [
+            "Psychic"
+        ],
+        "stats": "48/72/48/72/48/48"
+    },
+    "Unown-E": {
+        "types": [
+            "Psychic"
+        ],
+        "stats": "48/72/48/72/48/48"
+    },
+    "Unown-F": {
+        "types": [
+            "Psychic"
+        ],
+        "stats": "48/72/48/72/48/48"
+    },
+    "Unown-G": {
+        "types": [
+            "Psychic"
+        ],
+        "stats": "48/72/48/72/48/48"
+    },
+    "Unown-H": {
+        "types": [
+            "Psychic"
+        ],
+        "stats": "48/72/48/72/48/48"
+    },
+    "Unown-I": {
+        "types": [
+            "Psychic"
+        ],
+        "stats": "48/72/48/72/48/48"
+    },
+    "Unown-J": {
+        "types": [
+            "Psychic"
+        ],
+        "stats": "48/72/48/72/48/48"
+    },
+    "Unown-K": {
+        "types": [
+            "Psychic"
+        ],
+        "stats": "48/72/48/72/48/48"
+    },
+    "Unown-L": {
+        "types": [
+            "Psychic"
+        ],
+        "stats": "48/72/48/72/48/48"
+    },
+    "Unown-M": {
+        "types": [
+            "Psychic"
+        ],
+        "stats": "48/72/48/72/48/48"
+    },
+    "Unown-N": {
+        "types": [
+            "Psychic"
+        ],
+        "stats": "48/72/48/72/48/48"
+    },
+    "Unown-O": {
+        "types": [
+            "Psychic"
+        ],
+        "stats": "48/72/48/72/48/48"
+    },
+    "Unown-P": {
+        "types": [
+            "Psychic"
+        ],
+        "stats": "48/72/48/72/48/48"
+    },
+    "Unown-Q": {
+        "types": [
+            "Psychic"
+        ],
+        "stats": "48/72/48/72/48/48"
+    },
+    "Unown-R": {
+        "types": [
+            "Psychic"
+        ],
+        "stats": "48/72/48/72/48/48"
+    },
+    "Unown-S": {
+        "types": [
+            "Psychic"
+        ],
+        "stats": "48/72/48/72/48/48"
+    },
+    "Unown-T": {
+        "types": [
+            "Psychic"
+        ],
+        "stats": "48/72/48/72/48/48"
+    },
+    "Unown-U": {
+        "types": [
+            "Psychic"
+        ],
+        "stats": "48/72/48/72/48/48"
+    },
+    "Unown-V": {
+        "types": [
+            "Psychic"
+        ],
+        "stats": "48/72/48/72/48/48"
+    },
+    "Unown-W": {
+        "types": [
+            "Psychic"
+        ],
+        "stats": "48/72/48/72/48/48"
+    },
+    "Unown-X": {
+        "types": [
+            "Psychic"
+        ],
+        "stats": "48/72/48/72/48/48"
+    },
+    "Unown-Y": {
+        "types": [
+            "Psychic"
+        ],
+        "stats": "48/72/48/72/48/48"
+    },
+    "Unown-Z": {
+        "types": [
+            "Psychic"
+        ],
+        "stats": "48/72/48/72/48/48"
+    },
+    "Unown-Exclamation": {
+        "types": [
+            "Psychic"
+        ],
+        "stats": "48/72/48/72/48/48"
+    },
+    "Unown-Question": {
+        "types": [
+            "Psychic"
+        ],
+        "stats": "48/72/48/72/48/48"
+    },
+    "Deoxys-Normal": {
+        "types": [
+            "Psychic"
+        ],
+        "stats": "50/150/50/150/50/150"
+    },
+    "Burmy-Plant": {
+        "types": [
+            "Bug"
+        ],
+        "stats": "40/29/45/29/45/36"
+    },
+    "Burmy-Sandy": {
+        "types": [
+            "Bug"
+        ],
+        "stats": "40/29/45/29/45/36"
+    },
+    "Burmy-Trash": {
+        "types": [
+            "Bug"
+        ],
+        "stats": "40/29/45/29/45/36"
+    },
+    "Wormadam-Plant": {
+        "types": [
+            "Bug",
+            "Grass"
+        ],
+        "stats": "60/59/85/79/105/36"
+    },
+    "Cherrim-Overcast": {
+        "types": [
+            "Grass"
+        ],
+        "stats": "70/60/70/87/78/85"
+    },
+    "Shellos-West": {
+        "types": [
+            "Water"
+        ],
+        "stats": "76/48/48/57/62/34"
+    },
+    "Shellos-East": {
+        "types": [
+            "Water"
+        ],
+        "stats": "76/48/48/57/62/34"
+    },
+    "Gastrodon-West": {
+        "types": [
+            "Water",
+            "Ground"
+        ],
+        "stats": "111/83/68/92/82/39"
+    },
+    "Gastrodon-East": {
+        "types": [
+            "Water",
+            "Ground"
+        ],
+        "stats": "111/83/68/92/82/39"
+    },
+    "Giratina-Altered": {
+        "types": [
+            "Ghost",
+            "Dragon"
+        ],
+        "stats": "150/100/120/100/120/90"
+    },
+    "Shaymin-Land": {
+        "types": [
+            "Grass"
+        ],
+        "stats": "100/100/100/100/100/100"
+    },
+    "Arceus-Normal": {
+        "types": [
+            "Normal"
+        ],
+        "stats": "120/120/120/120/120/120"
+    },
+    "Basculin-Red-Striped": {
+        "types": [
+            "Water"
+        ],
+        "stats": "70/92/65/80/55/98"
+    },
+    "Darmanitan-Standard": {
+        "types": [
+            "Fire"
+        ],
+        "stats": "105/140/55/30/55/95"
+    },
+    "Deerling-Spring": {
+        "types": [
+            "Normal",
+            "Grass"
+        ],
+        "stats": "60/60/50/40/50/75"
+    },
+    "Deerling-Summer": {
+        "types": [
+            "Normal",
+            "Grass"
+        ],
+        "stats": "60/60/50/40/50/75"
+    },
+    "Deerling-Autumn": {
+        "types": [
+            "Normal",
+            "Grass"
+        ],
+        "stats": "60/60/50/40/50/75"
+    },
+    "Deerling-Winter": {
+        "types": [
+            "Normal",
+            "Grass"
+        ],
+        "stats": "60/60/50/40/50/75"
+    },
+    "Sawsbuck-Spring": {
+        "types": [
+            "Normal",
+            "Grass"
+        ],
+        "stats": "80/100/70/60/70/95"
+    },
+    "Sawsbuck-Summer": {
+        "types": [
+            "Normal",
+            "Grass"
+        ],
+        "stats": "80/100/70/60/70/95"
+    },
+    "Sawsbuck-Autumn": {
+        "types": [
+            "Normal",
+            "Grass"
+        ],
+        "stats": "80/100/70/60/70/95"
+    },
+    "Sawsbuck-Winter": {
+        "types": [
+            "Normal",
+            "Grass"
+        ],
+        "stats": "80/100/70/60/70/95"
+    },
+    "Tornadus-Incarnate": {
+        "types": [
+            "Flying"
+        ],
+        "stats": "79/115/70/125/80/111"
+    },
+    "Thundurus-Incarnate": {
+        "types": [
+            "Electric",
+            "Flying"
+        ],
+        "stats": "79/115/70/125/80/111"
+    },
+    "Landorus-Incarnate": {
+        "types": [
+            "Ground",
+            "Flying"
+        ],
+        "stats": "89/125/90/115/80/101"
+    },
+    "Keldeo-Ordinary": {
+        "types": [
+            "Water",
+            "Fighting"
+        ],
+        "stats": "91/72/90/129/90/108"
+    },
+    "Meloetta-Aria": {
+        "types": [
+            "Normal",
+            "Psychic"
+        ],
+        "stats": "100/77/77/128/128/90"
+    },
+    "Vivillon-Meadow": {
+        "types": [
+            "Bug",
+            "Flying"
+        ],
+        "stats": "80/52/50/90/50/89"
+    },
+    "Vivillon-Archipelago": {
+        "types": [
+            "Bug",
+            "Flying"
+        ],
+        "stats": "80/52/50/90/50/89"
+    },
+    "Vivillon-Continental": {
+        "types": [
+            "Bug",
+            "Flying"
+        ],
+        "stats": "80/52/50/90/50/89"
+    },
+    "Vivillon-Elegant": {
+        "types": [
+            "Bug",
+            "Flying"
+        ],
+        "stats": "80/52/50/90/50/89"
+    },
+    "Vivillon-Garden": {
+        "types": [
+            "Bug",
+            "Flying"
+        ],
+        "stats": "80/52/50/90/50/89"
+    },
+    "Vivillon-High Plains": {
+        "types": [
+            "Bug",
+            "Flying"
+        ],
+        "stats": "80/52/50/90/50/89"
+    },
+    "Vivillon-Icy Snow": {
+        "types": [
+            "Bug",
+            "Flying"
+        ],
+        "stats": "80/52/50/90/50/89"
+    },
+    "Vivillon-Jungle": {
+        "types": [
+            "Bug",
+            "Flying"
+        ],
+        "stats": "80/52/50/90/50/89"
+    },
+    "Vivillon-Marine": {
+        "types": [
+            "Bug",
+            "Flying"
+        ],
+        "stats": "80/52/50/90/50/89"
+    },
+    "Vivillon-Modern": {
+        "types": [
+            "Bug",
+            "Flying"
+        ],
+        "stats": "80/52/50/90/50/89"
+    },
+    "Vivillon-Monsoon": {
+        "types": [
+            "Bug",
+            "Flying"
+        ],
+        "stats": "80/52/50/90/50/89"
+    },
+    "Vivillon-Ocean": {
+        "types": [
+            "Bug",
+            "Flying"
+        ],
+        "stats": "80/52/50/90/50/89"
+    },
+    "Vivillon-Polar": {
+        "types": [
+            "Bug",
+            "Flying"
+        ],
+        "stats": "80/52/50/90/50/89"
+    },
+    "Vivillon-River": {
+        "types": [
+            "Bug",
+            "Flying"
+        ],
+        "stats": "80/52/50/90/50/89"
+    },
+    "Vivillon-Sandstorm": {
+        "types": [
+            "Bug",
+            "Flying"
+        ],
+        "stats": "80/52/50/90/50/89"
+    },
+    "Vivillon-Savanna": {
+        "types": [
+            "Bug",
+            "Flying"
+        ],
+        "stats": "80/52/50/90/50/89"
+    },
+    "Vivillon-Sun": {
+        "types": [
+            "Bug",
+            "Flying"
+        ],
+        "stats": "80/52/50/90/50/89"
+    },
+    "Vivillon-Tundra": {
+        "types": [
+            "Bug",
+            "Flying"
+        ],
+        "stats": "80/52/50/90/50/89"
+    },
+    "Flabébé-Red": {
+        "types": [
+            "Fairy"
+        ],
+        "stats": "44/38/39/61/79/42"
+    },
+    "Flabébé-Blue": {
+        "types": [
+            "Fairy"
+        ],
+        "stats": "44/38/39/61/79/42"
+    },
+    "Flabébé-Orange": {
+        "types": [
+            "Fairy"
+        ],
+        "stats": "44/38/39/61/79/42"
+    },
+    "Flabébé-White": {
+        "types": [
+            "Fairy"
+        ],
+        "stats": "44/38/39/61/79/42"
+    },
+    "Flabébé-Yellow": {
+        "types": [
+            "Fairy"
+        ],
+        "stats": "44/38/39/61/79/42"
+    },
+    "Floette-Red": {
+        "types": [
+            "Fairy"
+        ],
+        "stats": "54/45/47/75/98/52"
+    },
+    "Floette-Blue": {
+        "types": [
+            "Fairy"
+        ],
+        "stats": "54/45/47/75/98/52"
+    },
+    "Floette-Orange": {
+        "types": [
+            "Fairy"
+        ],
+        "stats": "54/45/47/75/98/52"
+    },
+    "Floette-White": {
+        "types": [
+            "Fairy"
+        ],
+        "stats": "54/45/47/75/98/52"
+    },
+    "Floette-Yellow": {
+        "types": [
+            "Fairy"
+        ],
+        "stats": "54/45/47/75/98/52"
+    },
+    "Florges-Red": {
+        "types": [
+            "Fairy"
+        ],
+        "stats": "78/65/68/112/154/75"
+    },
+    "Florges-Blue": {
+        "types": [
+            "Fairy"
+        ],
+        "stats": "78/65/68/112/154/75"
+    },
+    "Florges-Orange": {
+        "types": [
+            "Fairy"
+        ],
+        "stats": "78/65/68/112/154/75"
+    },
+    "Florges-White": {
+        "types": [
+            "Fairy"
+        ],
+        "stats": "78/65/68/112/154/75"
+    },
+    "Florges-Yellow": {
+        "types": [
+            "Fairy"
+        ],
+        "stats": "78/65/68/112/154/75"
+    },
+    "Furfrou-Natural": {
+        "types": [
+            "Normal"
+        ],
+        "stats": "75/80/60/65/90/102"
+    },
+    "Furfrou-Dandy": {
+        "types": [
+            "Normal"
+        ],
+        "stats": "75/80/60/65/90/102"
+    },
+    "Furfrou-Debutante": {
+        "types": [
+            "Normal"
+        ],
+        "stats": "75/80/60/65/90/102"
+    },
+    "Furfrou-Diamond": {
+        "types": [
+            "Normal"
+        ],
+        "stats": "75/80/60/65/90/102"
+    },
+    "Furfrou-Heart": {
+        "types": [
+            "Normal"
+        ],
+        "stats": "75/80/60/65/90/102"
+    },
+    "Furfrou-Kabuki": {
+        "types": [
+            "Normal"
+        ],
+        "stats": "75/80/60/65/90/102"
+    },
+    "Furfrou-La Reine": {
+        "types": [
+            "Normal"
+        ],
+        "stats": "75/80/60/65/90/102"
+    },
+    "Furfrou-Matron": {
+        "types": [
+            "Normal"
+        ],
+        "stats": "75/80/60/65/90/102"
+    },
+    "Furfrou-Pharaoh": {
+        "types": [
+            "Normal"
+        ],
+        "stats": "75/80/60/65/90/102"
+    },
+    "Furfrou-Star": {
+        "types": [
+            "Normal"
+        ],
+        "stats": "75/80/60/65/90/102"
+    },
+    "Meowstic-M": {
+        "types": [
+            "Psychic"
+        ],
+        "stats": "74/48/76/83/81/104"
+    },
+    "Aegislash-Shield": {
+        "types": [
+            "Steel",
+            "Ghost"
+        ],
+        "stats": "60/50/140/50/140/60"
+    },
+    "Pumpkaboo-Average": {
+        "types": [
+            "Ghost",
+            "Grass"
+        ],
+        "stats": "49/66/70/44/55/51"
+    },
+    "Gourgeist-Average": {
+        "types": [
+            "Ghost",
+            "Grass"
+        ],
+        "stats": "65/90/122/58/75/84"
+    },
+    "Xerneas-Active": {
+        "types": [
+            "Fairy"
+        ],
+        "stats": "126/131/95/131/98/99"
+    },
+    "Zygarde-50%": {
+        "types": [
+            "Dragon",
+            "Ground"
+        ],
+        "stats": "108/100/121/81/95/95"
+    },
+    "Hoopa-Confined": {
+        "types": [
+            "Psychic",
+            "Ghost"
+        ],
+        "stats": "80/110/60/150/130/70"
+    },
+    "Oricorio-Baile": {
+        "types": [
+            "Fire",
+            "Flying"
+        ],
+        "stats": "75/70/70/98/70/93"
+    },
+    "Rockruff-Midday": {
+        "types": [
+            "Rock"
+        ],
+        "stats": "45/65/40/30/40/60"
+    },
+    "Lycanroc-Midday": {
+        "types": [
+            "Rock"
+        ],
+        "stats": "75/115/65/55/65/112"
+    },
+    "Wishiwashi-Solo": {
+        "types": [
+            "Water"
+        ],
+        "stats": "45/20/20/25/25/40"
+    },
+    "Silvally-Normal": {
+        "types": [
+            "Normal"
+        ],
+        "stats": "95/95/95/95/95/95"
+    },
+    "Minior-Red": {
+        "types": [
+            "Rock",
+            "Flying"
+        ],
+        "stats": "60/100/60/100/60/120"
+    },
+    "Minior-Orange": {
+        "types": [
+            "Rock",
+            "Flying"
+        ],
+        "stats": "60/100/60/100/60/120"
+    },
+    "Minior-Yellow": {
+        "types": [
+            "Rock",
+            "Flying"
+        ],
+        "stats": "60/100/60/100/60/120"
+    },
+    "Minior-Green": {
+        "types": [
+            "Rock",
+            "Flying"
+        ],
+        "stats": "60/100/60/100/60/120"
+    },
+    "Minior-Blue": {
+        "types": [
+            "Rock",
+            "Flying"
+        ],
+        "stats": "60/100/60/100/60/120"
+    },
+    "Minior-Indigo": {
+        "types": [
+            "Rock",
+            "Flying"
+        ],
+        "stats": "60/100/60/100/60/120"
+    },
+    "Minior-Violet": {
+        "types": [
+            "Rock",
+            "Flying"
+        ],
+        "stats": "60/100/60/100/60/120"
+    },
+    "Mimikyu-Disguised": {
+        "types": [
+            "Ghost",
+            "Fairy"
+        ],
+        "stats": "55/90/80/50/105/96"
+    },
+    "Toxtricity-Amped": {
+        "types": [
+            "Electric",
+            "Poison"
+        ],
+        "stats": "75/98/70/114/70/75"
+    },
+    "Sinistea-Phony": {
+        "types": [
+            "Ghost"
+        ],
+        "stats": "40/45/45/74/54/50"
+    },
+    "Polteageist-Phony": {
+        "types": [
+            "Ghost"
+        ],
+        "stats": "60/65/65/134/114/70"
+    },
+    "Alcremie-Vanilla-Cream": {
+        "types": [
+            "Fairy"
+        ],
+        "stats": "65/60/75/110/121/64"
+    },
+    "Alcremie-Ruby-Cream": {
+        "types": [
+            "Fairy"
+        ],
+        "stats": "65/60/75/110/121/64"
+    },
+    "Alcremie-Matcha-Cream": {
+        "types": [
+            "Fairy"
+        ],
+        "stats": "65/60/75/110/121/64"
+    },
+    "Alcremie-Mint-Cream": {
+        "types": [
+            "Fairy"
+        ],
+        "stats": "65/60/75/110/121/64"
+    },
+    "Alcremie-Lemon-Cream": {
+        "types": [
+            "Fairy"
+        ],
+        "stats": "65/60/75/110/121/64"
+    },
+    "Alcremie-Salted-Cream": {
+        "types": [
+            "Fairy"
+        ],
+        "stats": "65/60/75/110/121/64"
+    },
+    "Alcremie-Ruby-Swirl": {
+        "types": [
+            "Fairy"
+        ],
+        "stats": "65/60/75/110/121/64"
+    },
+    "Alcremie-Caramel-Swirl": {
+        "types": [
+            "Fairy"
+        ],
+        "stats": "65/60/75/110/121/64"
+    },
+    "Alcremie-Rainbow-Swirl": {
+        "types": [
+            "Fairy"
+        ],
+        "stats": "65/60/75/110/121/64"
+    },
+    "Eiscue-Ice": {
+        "types": [
+            "Ice"
+        ],
+        "stats": "75/80/110/65/90/50"
+    },
+    "Indeedee-M": {
+        "types": [
+            "Psychic",
+            "Normal"
+        ],
+        "stats": "60/65/55/105/95/95"
+    },
+    "Morpeko-Full-Belly": {
+        "types": [
+            "Electric",
+            "Dark"
+        ],
+        "stats": "58/95/58/70/58/97"
+    },
+    "Zacian-Hero": {
+        "types": [
+            "Fairy"
+        ],
+        "stats": "92/120/115/80/115/138"
+    },
+    "Zamazenta-Hero": {
+        "types": [
+            "Fighting"
+        ],
+        "stats": "92/120/115/80/115/138"
+    },
+    "Urshifu-Single-Strike": {
+        "types": [
+            "Fighting",
+            "Dark"
+        ],
+        "stats": "100/130/100/63/60/97"
+    },
+    "Basculegion-M": {
+        "types": [
+            "Water",
+            "Ghost"
+        ],
+        "stats": "120/112/65/80/75/78"
+    },
+    "Enamorus-Incarnate": {
+        "types": [
+            "Fairy",
+            "Flying"
+        ],
+        "stats": "74/115/70/135/80/106"
+    },
+    "Oinkologne-M": {
+        "types": [
+            "Normal"
+        ],
+        "stats": "110/100/75/59/80/65"
+    },
+    "Maushold-Three": {
+        "types": [
+            "Normal"
+        ],
+        "stats": "74/75/70/65/75/111"
+    },
+    "Squawkabilly-Green": {
+        "types": [
+            "Normal",
+            "Flying"
+        ],
+        "stats": "82/96/51/45/51/92"
+    },
+    "Palafin-Zero": {
+        "types": [
+            "Water"
+        ],
+        "stats": "100/70/72/53/62/100"
+    },
+    "Tatsugiri-Curly": {
+        "types": [
+            "Dragon",
+            "Water"
+        ],
+        "stats": "68/50/60/120/95/82"
+    },
+    "Dudunsparce-Two-Segment": {
+        "types": [
+            "Normal"
+        ],
+        "stats": "125/100/80/85/75/55"
+    },
+    "Gimmighoul-Chest": {
+        "types": [
+            "Ghost"
+        ],
+        "stats": "45/30/70/75/70/10"
+    },
+    "Poltchageist-Counterfeit": {
+        "types": [
+            "Grass",
+            "Ghost"
+        ],
+        "stats": "40/45/45/74/54/50"
+    },
+    "Sinistcha-Unremarkable": {
+        "types": [
+            "Grass",
+            "Ghost"
+        ],
+        "stats": "71/60/106/121/80/70"
+    },
+    "Ogerpon-Teal": {
+        "types": [
+            "Grass"
+        ],
+        "stats": "80/120/84/60/96/110"
+    },
+    "Venomicon-Prologue": {
+        "types": [
+            "Poison",
+            "Flying"
+        ],
+        "stats": "85/50/113/118/90/64"
+    },
+    "Ramnarok-Dormant": {
+        "types": [
+            "Fire",
+            "Steel"
+        ],
+        "stats": "110/56/104/111/134/85"
+    },
+    "Pokestar UFO-PropU1": {
+        "types": [
+            "Flying",
+            "Electric"
+        ],
+        "stats": "100/100/100/100/100/100"
+    },
+    "Pokestar Brycen-Man-Prop": {
+        "types": [
+            "Dark",
+            "Psychic"
+        ],
+        "stats": "100/100/100/100/100/100"
+    },
+    "Pokestar MT-Prop": {
+        "types": [
+            "Steel"
+        ],
+        "stats": "100/100/100/100/100/100"
+    },
+    "Pokestar MT2-Prop": {
+        "types": [
+            "Steel",
+            "Electric"
+        ],
+        "stats": "100/100/100/100/100/100"
+    },
+    "Pokestar Transport-Prop": {
+        "types": [
+            "Steel"
+        ],
+        "stats": "100/100/100/100/100/100"
+    },
+    "Pokestar Giant-2": {
+        "types": [
+            "Normal"
+        ],
+        "stats": "100/100/100/100/100/100"
+    },
+    "Pokestar Giant-PropO1": {
+        "types": [
+            "Normal"
+        ],
+        "stats": "100/100/100/100/100/100"
+    },
+    "Pokestar Giant-PropO2": {
+        "types": [
+            "Normal"
+        ],
+        "stats": "100/100/100/100/100/100"
+    },
+    "Pokestar Humanoid-Prop": {
+        "types": [
+            "Normal"
+        ],
+        "stats": "100/100/100/100/100/100"
+    },
+    "Pokestar Monster-Prop": {
+        "types": [
+            "Dark"
+        ],
+        "stats": "100/100/100/100/100/100"
+    },
+    "Pokestar F-00-Prop": {
+        "types": [
+            "Steel",
+            "Normal"
+        ],
+        "stats": "100/100/100/100/100/100"
+    },
+    "Pokestar F-002-Prop": {
+        "types": [
+            "Steel",
+            "Normal"
+        ],
+        "stats": "100/100/100/100/100/100"
+    },
+    "Pokestar Spirit-Prop": {
+        "types": [
+            "Dark",
+            "Ghost"
+        ],
+        "stats": "100/100/100/100/100/100"
+    },
+    "Pokestar Black Door-Prop": {
+        "types": [
+            "Grass"
+        ],
+        "stats": "100/100/100/100/100/100"
+    },
+    "Pokestar White Door-Prop": {
+        "types": [
+            "Fire"
+        ],
+        "stats": "100/100/100/100/100/100"
+    },
+    "Pokestar Black Belt-Prop": {
+        "types": [
+            "Fighting"
+        ],
+        "stats": "100/100/100/100/100/100"
+    },
     "Alolan Raichu": {
         "types": [
             "Electric",
@@ -9715,6 +10783,12 @@
             "Fairy"
         ],
         "stats": "73/67/75/81/100/109"
+    },
+    "Alolan Persian": {
+        "types": [
+            "Dark"
+        ],
+        "stats": "65/60/60/75/65/115"
     },
     "Hisuian Arcanine": {
         "types": [
@@ -9859,12 +10933,33 @@
         ],
         "stats": "75/117/65/55/65/110"
     },
+    "Female Indeedee": {
+        "types": [
+            "Psychic",
+            "Normal"
+        ],
+        "stats": "70/55/65/95/105/85"
+    },
     "Female Basculegion": {
         "types": [
             "Water",
             "Ghost"
         ],
         "stats": "120/92/65/100/75/78"
+    },
+    "Tatsugiri Droopy Form": {
+        "types": [
+            "Dragon",
+            "Water"
+        ],
+        "stats": "68/50/60/120/95/82"
+    },
+    "Tatsugiri Stretchy Form": {
+        "types": [
+            "Dragon",
+            "Water"
+        ],
+        "stats": "68/50/60/120/95/82"
     },
     "Mega Abomasnow": {
         "types": [
@@ -10027,6 +11122,20 @@
         ],
         "stats": "105/125/100/60/100/100"
     },
+    "Mega Latias": {
+        "types": [
+            "Dragon",
+            "Psychic"
+        ],
+        "stats": "80/100/120/140/150/110"
+    },
+    "Mega Latios": {
+        "types": [
+            "Dragon",
+            "Psychic"
+        ],
+        "stats": "80/130/100/160/120/110"
+    },
     "Mega Lopunny": {
         "types": [
             "Normal",
@@ -10088,6 +11197,13 @@
             "Ghost"
         ],
         "stats": "50/85/125/85/115/20"
+    },
+    "Mega Salamence": {
+        "types": [
+            "Dragon",
+            "Flying"
+        ],
+        "stats": "95/145/130/120/90/120"
     },
     "Mega Sceptile": {
         "types": [
@@ -10151,12 +11267,26 @@
         ],
         "stats": "75/110/105/30/70/100"
     },
+    "Mega Absol Z": {
+        "types": [
+            "Dark",
+            "Ghost"
+        ],
+        "stats": "65/154/60/75/60/151"
+    },
     "Mega Barbaracle": {
         "types": [
             "Rock",
             "Fighting"
         ],
         "stats": "72/140/130/64/106/88"
+    },
+    "Mega Baxcalibur": {
+        "types": [
+            "Dragon",
+            "Ice"
+        ],
+        "stats": "115/175/117/105/101/87"
     },
     "Mega Chandelure": {
         "types": [
@@ -10267,12 +11397,25 @@
         ],
         "stats": "70/80/70/140/100/120"
     },
+    "Mega Garchomp Z": {
+        "types": [
+            "Dragon"
+        ],
+        "stats": "108/130/85/141/85/151"
+    },
     "Mega Glimmora": {
         "types": [
             "Rock",
             "Poison"
         ],
         "stats": "83/90/105/150/96/101"
+    },
+    "Mega Golisopod": {
+        "types": [
+            "Bug",
+            "Steel"
+        ],
+        "stats": "75/150/175/70/120/40"
     },
     "Mega Golurk": {
         "types": [
@@ -10294,6 +11437,20 @@
             "Flying"
         ],
         "stats": "78/137/100/74/93/118"
+    },
+    "Mega Heatran": {
+        "types": [
+            "Fire",
+            "Steel"
+        ],
+        "stats": "91/120/106/175/141/67"
+    },
+    "Mega Lucario Z": {
+        "types": [
+            "Fighting",
+            "Steel"
+        ],
+        "stats": "70/100/70/164/70/151"
     },
     "Mega Malamar": {
         "types": [
@@ -10382,11 +11539,38 @@
         ],
         "stats": "60/100/105/130/105/120"
     },
+    "Mega Tatsugiri": {
+        "types": [
+            "Dragon",
+            "Water"
+        ],
+        "stats": "68/65/90/135/125/92"
+    },
+    "Mega Tatsugiri Droopy Form": {
+        "types": [
+            "Dragon",
+            "Water"
+        ],
+        "stats": "68/65/90/135/125/92"
+    },
+    "Mega Tatsugiri Stretchy Form": {
+        "types": [
+            "Dragon",
+            "Water"
+        ],
+        "stats": "68/65/90/135/125/92"
+    },
     "Mega Victreebel": {
         "types": [
             "Grass",
             "Poison"
         ],
         "stats": "80/125/85/135/95/70"
+    },
+    "Mega Floette": {
+        "types": [
+            "Fairy"
+        ],
+        "stats": "74/85/87/155/148/102"
     }
 }

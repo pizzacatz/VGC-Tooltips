@@ -46,7 +46,7 @@ async function displayName(slug) {
 }
 
 async function main() {
-    const champions = JSON.parse(fs.readFileSync(findSource('champions-logic-mb.json'), 'utf8'));
+    const champions = JSON.parse(fs.readFileSync(findSource('champions-logic.json'), 'utf8'));
     const pokemon = JSON.parse(fs.readFileSync(path.join(ROOT, 'pokemon.json'), 'utf8'));
 
     // Only hyphenated names can diverge — "Incineroar" is "Incineroar" everywhere.
@@ -90,7 +90,7 @@ async function main() {
         if (!mega) { omitted.push(key); continue; }
         const base = speciesBySlug[mega.base_slug];
         if (!base) { omitted.push(key); continue; }
-        const suffix = /-Mega-([XY])$/.exec(key);
+        const suffix = /-Mega-([XYZ])$/.exec(key);
         derived[`Mega ${nameOf(base)}${suffix ? ' ' + suffix[1] : ''}`] = key;
     }
 

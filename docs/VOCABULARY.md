@@ -272,7 +272,7 @@ place a stale copy could hide.
 | **anchored pattern** | a regex pinned to a specific position, not a loose substring | cues are tied to sentence-relative positions to avoid false positives |
 | **context window** | a bounded span of surrounding text to test | the 40-character `CONTEXT_CHARS` budget in `resolveCategory` |
 | **priority ordering / tie-break** | a default choice when no rule decides | `CATEGORY_PRIORITY = ['move', 'pokemon', 'ability', 'item', 'nature']` |
-| **site profile** | per-site config for containers/scopes/cues | each object in `SITE_PROFILES` (Showdown, PokePaste, two Limitless variants) |
+| **site profile** | per-site config for containers/scopes/cues | each object in `SITE_PROFILES` (Showdown, PokePaste, VR Pastes, two Limitless variants) |
 
 ### Data pipeline & build
 

@@ -51,7 +51,7 @@ CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
 ## champions-logic
 
-`data files/champions-logic-mb.json` is the consolidated Regulation M-B export
+`data files/champions-logic.json` is the consolidated Regulation M-D export
 from the champions-logic project
 (<https://github.com/pizzacatz/champions_logic>), a sibling project by the same
 author as this one. Where it and the Showdown sources disagree about something
@@ -59,7 +59,7 @@ legal in Pokémon Champions, it is what the generated libraries use.
 
 Its own data has two origins, both recorded per row in the export's `sources`
 list: the majority is Pokémon Showdown-derived and so is covered by the MIT
-notice above, and the Champions-specific parts — the Regulation M-B roster, the
+notice above, and the Champions-specific parts — the Regulation M-D roster, the
 PP scheme, move Classifications, and the Champions-original Mega abilities and
 stones — are the author's own in-game observation, together with published
 regulation listings from Serebii, Victory Road, Game8 and Pokémon.com.
